@@ -83,12 +83,12 @@ export function RoomCell({ room }) {
   );
 }
 
-// Diferença entre antes e depois: "▲ 50% (+1.000)", "▼ 25% (-100)" ou "igual".
+// Diferença entre antes e depois: "▲ 50% (+1.000)", "▼ 25% (-100)" ou "Igual".
 // Mais → vermelho, menos → verde.
 export function Delta({ before, after, format = fmt }) {
   if (before == null) return <Empty />;
   const diff = after - before;
-  if (diff === 0) return <span className="delta same">igual</span>;
+  if (diff === 0) return <span className="delta same">Igual</span>;
   if (!before) return <span className="delta up">▲ novo (+{format(after)})</span>;
   const up = diff > 0;
   const pct = Math.abs((diff / before) * 100).toLocaleString("pt-BR", { maximumFractionDigits: 1 });
