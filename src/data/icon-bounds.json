@@ -1,0 +1,1618 @@
+{
+"/assets/monsters/adult-goanna.gif": [
+64,
+64,
+20,
+6,
+24,
+57
+],
+"/assets/monsters/afflicted-strider.gif": [
+64,
+64,
+2,
+6,
+62,
+49
+],
+"/assets/monsters/ancient-scarab.gif": [
+64,
+64,
+7,
+9,
+51,
+54
+],
+"/assets/monsters/barbarian-bloodwalker.gif": [
+64,
+64,
+5,
+15,
+55,
+36
+],
+"/assets/monsters/bashmu.gif": [
+64,
+64,
+8,
+5,
+48,
+55
+],
+"/assets/monsters/blue-djinn.gif": [
+64,
+64,
+2,
+2,
+58,
+52
+],
+"/assets/monsters/bony-sea-devil.gif": [
+64,
+64,
+13,
+6,
+39,
+51
+],
+"/assets/monsters/breach-brood.gif": [
+64,
+64,
+1,
+18,
+61,
+46
+],
+"/assets/monsters/bulltaur-alchemist.gif": [
+64,
+64,
+2,
+5,
+61,
+59
+],
+"/assets/monsters/burning-book.gif": [
+64,
+64,
+8,
+4,
+49,
+59
+],
+"/assets/monsters/burning-gladiator.gif": [
+64,
+64,
+12,
+31,
+38,
+33
+],
+"/assets/monsters/candy-horror.gif": [
+64,
+64,
+2,
+3,
+60,
+61
+],
+"/assets/monsters/chasm-spawn.gif": [
+64,
+64,
+15,
+18,
+32,
+46
+],
+"/assets/monsters/cloak-of-terror.gif": [
+64,
+64,
+19,
+18,
+42,
+46
+],
+"/assets/monsters/cobra-assassin.gif": [
+64,
+64,
+15,
+31,
+33,
+32
+],
+"/assets/monsters/corym-vanguard.gif": [
+64,
+64,
+9,
+17,
+46,
+35
+],
+"/assets/monsters/crazed-summer-rearguard.gif": [
+64,
+64,
+15,
+26,
+34,
+33
+],
+"/assets/monsters/cult-believer.gif": [
+64,
+64,
+16,
+31,
+33,
+33
+],
+"/assets/monsters/cursed-book.gif": [
+64,
+64,
+8,
+4,
+49,
+59
+],
+"/assets/monsters/cyclops.gif": [
+64,
+64,
+2,
+0,
+61,
+63
+],
+"/assets/monsters/dark-carnisylvan.gif": [
+64,
+64,
+0,
+7,
+63,
+55
+],
+"/assets/monsters/dark-monk.gif": [
+64,
+64,
+18,
+15,
+30,
+35
+],
+"/assets/monsters/darklight-source.gif": [
+64,
+64,
+7,
+8,
+57,
+55
+],
+"/assets/monsters/dawnfire-asura.gif": [
+64,
+64,
+15,
+16,
+32,
+32
+],
+"/assets/monsters/deathling-scout.gif": [
+64,
+64,
+0,
+19,
+63,
+45
+],
+"/assets/monsters/deepling-scout.gif": [
+64,
+64,
+0,
+12,
+63,
+45
+],
+"/assets/monsters/demon-outcast.gif": [
+64,
+64,
+7,
+11,
+49,
+53
+],
+"/assets/monsters/demon-skeleton.gif": [
+64,
+64,
+15,
+15,
+33,
+34
+],
+"/assets/monsters/demon.gif": [
+64,
+64,
+3,
+1,
+60,
+63
+],
+"/assets/monsters/dragolisk.gif": [
+64,
+64,
+0,
+8,
+63,
+49
+],
+"/assets/monsters/dragon-lord.gif": [
+64,
+64,
+0,
+2,
+64,
+62
+],
+"/assets/monsters/dragon.gif": [
+64,
+64,
+0,
+2,
+64,
+62
+],
+"/assets/monsters/draken-abomination.gif": [
+64,
+64,
+3,
+12,
+58,
+52
+],
+"/assets/monsters/dwarf.gif": [
+64,
+64,
+21,
+19,
+26,
+29
+],
+"/assets/monsters/dworc-voodoomaster.gif": [
+64,
+64,
+13,
+36,
+39,
+28
+],
+"/assets/monsters/elf.gif": [
+64,
+64,
+17,
+32,
+31,
+32
+],
+"/assets/monsters/energetic-book.gif": [
+64,
+64,
+8,
+4,
+49,
+59
+],
+"/assets/monsters/exotic-cave-spider.gif": [
+64,
+64,
+5,
+3,
+57,
+61
+],
+"/assets/monsters/falcon-knight.gif": [
+64,
+64,
+13,
+30,
+38,
+33
+],
+"/assets/monsters/flimsy-lost-soul.gif": [
+64,
+64,
+8,
+9,
+49,
+47
+],
+"/assets/monsters/foam-stalker.gif": [
+64,
+64,
+17,
+20,
+38,
+44
+],
+"/assets/monsters/frost-dragon.gif": [
+64,
+64,
+2,
+1,
+62,
+63
+],
+"/assets/monsters/fury.gif": [
+64,
+64,
+12,
+23,
+39,
+41
+],
+"/assets/monsters/gazer-spectre.gif": [
+64,
+64,
+11,
+4,
+48,
+58
+],
+"/assets/monsters/giant-rat.gif": [
+64,
+64,
+23,
+11,
+39,
+52
+],
+"/assets/monsters/giant-spider.gif": [
+60,
+61,
+2,
+0,
+57,
+61
+],
+"/assets/monsters/girtablilu-warrior.gif": [
+64,
+64,
+6,
+8,
+49,
+55
+],
+"/assets/monsters/glooth-bandit.gif": [
+64,
+64,
+14,
+30,
+34,
+33
+],
+"/assets/monsters/goblin.gif": [
+64,
+64,
+16,
+35,
+32,
+29
+],
+"/assets/monsters/gorerilla.gif": [
+64,
+64,
+12,
+15,
+41,
+49
+],
+"/assets/monsters/greed-elemental.webp": [
+64,
+64,
+1,
+1,
+61,
+62
+],
+"/assets/monsters/grim-reaper.gif": [
+64,
+64,
+5,
+12,
+56,
+40
+],
+"/assets/monsters/grimeleech.gif": [
+64,
+64,
+0,
+0,
+63,
+64
+],
+"/assets/monsters/hideous-fungus.gif": [
+64,
+64,
+1,
+0,
+62,
+63
+],
+"/assets/monsters/icecold-book.gif": [
+64,
+64,
+8,
+4,
+49,
+59
+],
+"/assets/monsters/iks-yapunac.gif": [
+64,
+64,
+15,
+18,
+49,
+46
+],
+"/assets/monsters/infernal-demon.gif": [
+64,
+64,
+3,
+1,
+60,
+63
+],
+"/assets/monsters/kongra.gif": [
+64,
+64,
+8,
+21,
+48,
+42
+],
+"/assets/monsters/lamassu.gif": [
+64,
+64,
+12,
+0,
+48,
+61
+],
+"/assets/monsters/lumbering-carnivor.gif": [
+64,
+64,
+9,
+8,
+55,
+56
+],
+"/assets/monsters/many-faces.gif": [
+64,
+64,
+7,
+8,
+48,
+47
+],
+"/assets/monsters/medusa.gif": [
+64,
+64,
+7,
+24,
+53,
+39
+],
+"/assets/monsters/minotaur-cult-zealot.gif": [
+64,
+64,
+17,
+17,
+31,
+31
+],
+"/assets/monsters/minotaur-hunter.gif": [
+64,
+64,
+6,
+5,
+52,
+56
+],
+"/assets/monsters/minotaur.gif": [
+64,
+64,
+17,
+17,
+31,
+31
+],
+"/assets/monsters/mutated-human.gif": [
+64,
+64,
+14,
+33,
+35,
+31
+],
+"/assets/monsters/naga-warrior.gif": [
+64,
+64,
+2,
+11,
+58,
+48
+],
+"/assets/monsters/nighthunter.gif": [
+64,
+64,
+7,
+23,
+53,
+31
+],
+"/assets/monsters/nightmare.gif": [
+64,
+64,
+11,
+10,
+42,
+44
+],
+"/assets/monsters/noxious-ripptor.gif": [
+64,
+64,
+7,
+11,
+52,
+46
+],
+"/assets/monsters/ogre-rowdy.gif": [
+64,
+64,
+0,
+10,
+64,
+52
+],
+"/assets/monsters/omega-battler.gif": [
+64,
+64,
+16,
+14,
+33,
+38
+],
+"/assets/monsters/omega-rampart.gif": [
+64,
+64,
+15,
+14,
+36,
+38
+],
+"/assets/monsters/pirat-bombardier.gif": [
+64,
+64,
+17,
+29,
+30,
+31
+],
+"/assets/monsters/pirate-cutthroat.gif": [
+64,
+64,
+16,
+33,
+32,
+31
+],
+"/assets/monsters/quara-looter.gif": [
+64,
+64,
+1,
+2,
+62,
+62
+],
+"/assets/monsters/quara-mantassin-scout.gif": [
+64,
+64,
+11,
+7,
+42,
+50
+],
+"/assets/monsters/retching-horror.gif": [
+64,
+64,
+2,
+14,
+62,
+50
+],
+"/assets/monsters/rhindeer.gif": [
+64,
+64,
+4,
+6,
+58,
+56
+],
+"/assets/monsters/rootthing-amber-shaper.gif": [
+64,
+64,
+2,
+13,
+61,
+48
+],
+"/assets/monsters/rotten-golem.gif": [
+64,
+64,
+9,
+4,
+55,
+60
+],
+"/assets/monsters/rotworm.gif": [
+64,
+64,
+17,
+17,
+30,
+30
+],
+"/assets/monsters/scarab.gif": [
+64,
+64,
+18,
+16,
+30,
+30
+],
+"/assets/monsters/skeleton-elite-warrior.gif": [
+64,
+64,
+15,
+30,
+37,
+34
+],
+"/assets/monsters/sopping-carcass.gif": [
+64,
+64,
+10,
+14,
+44,
+38
+],
+"/assets/monsters/sopping-corpus.gif": [
+64,
+64,
+8,
+14,
+49,
+39
+],
+"/assets/monsters/stonerefiner.gif": [
+64,
+64,
+19,
+21,
+25,
+41
+],
+"/assets/monsters/troll.gif": [
+64,
+64,
+15,
+16,
+36,
+33
+],
+"/assets/monsters/true-dawnfire-asura.gif": [
+64,
+64,
+12,
+11,
+40,
+45
+],
+"/assets/monsters/wandering-pillar.gif": [
+64,
+64,
+6,
+8,
+53,
+54
+],
+"/assets/monsters/waspoid.gif": [
+64,
+64,
+7,
+7,
+49,
+56
+],
+"/assets/monsters/weakened-frazzlemaw.gif": [
+64,
+64,
+17,
+22,
+29,
+26
+],
+"/assets/monsters/wereboar.gif": [
+64,
+64,
+7,
+15,
+54,
+49
+],
+"/assets/monsters/werecrocodile.gif": [
+64,
+64,
+7,
+5,
+52,
+56
+],
+"/assets/monsters/werehyaena.gif": [
+64,
+64,
+12,
+13,
+40,
+38
+],
+"/assets/monsters/werelioness.gif": [
+64,
+64,
+15,
+25,
+34,
+38
+],
+"/assets/monsters/weretiger.gif": [
+64,
+64,
+7,
+11,
+51,
+45
+],
+"/assets/monsters/wyrm.gif": [
+64,
+64,
+7,
+5,
+50,
+59
+],
+"/assets/tasks/amazons-valkyries.png": [
+64,
+64,
+28,
+32,
+36,
+32
+],
+"/assets/tasks/asura-citadel.png": [
+64,
+64,
+16,
+12,
+44,
+47
+],
+"/assets/tasks/asura.png": [
+64,
+64,
+32,
+32,
+32,
+32
+],
+"/assets/tasks/azzilon-castle.png": [
+64,
+64,
+10,
+10,
+54,
+54
+],
+"/assets/tasks/banuta-deeper.png": [
+64,
+64,
+10,
+25,
+53,
+39
+],
+"/assets/tasks/banuta-surface.png": [
+64,
+64,
+16,
+22,
+48,
+42
+],
+"/assets/tasks/barbarians.png": [
+64,
+64,
+9,
+28,
+55,
+36
+],
+"/assets/tasks/book-world-chapter-i-ii.png": [
+64,
+64,
+21,
+12,
+41,
+52
+],
+"/assets/tasks/book-world-chapter-iii-iv.png": [
+64,
+64,
+15,
+16,
+48,
+47
+],
+"/assets/tasks/bulltaur-lair.png": [
+64,
+64,
+2,
+5,
+61,
+59
+],
+"/assets/tasks/buried-cathedral.png": [
+64,
+64,
+13,
+10,
+48,
+53
+],
+"/assets/tasks/candia.png": [
+64,
+64,
+2,
+3,
+60,
+61
+],
+"/assets/tasks/carnivor.png": [
+64,
+64,
+9,
+8,
+55,
+56
+],
+"/assets/tasks/castle-catacombs.png": [
+64,
+64,
+3,
+3,
+61,
+61
+],
+"/assets/tasks/catacombs.png": [
+64,
+64,
+3,
+1,
+60,
+63
+],
+"/assets/tasks/classic-minotaurs.png": [
+32,
+32,
+1,
+1,
+31,
+31
+],
+"/assets/tasks/claustrophobic-inferno.png": [
+64,
+64,
+14,
+10,
+49,
+53
+],
+"/assets/tasks/cobra-bastion.png": [
+64,
+64,
+30,
+32,
+33,
+32
+],
+"/assets/tasks/coryms.png": [
+64,
+64,
+23,
+29,
+39,
+35
+],
+"/assets/tasks/crystal-enigma.png": [
+64,
+64,
+16,
+23,
+40,
+34
+],
+"/assets/tasks/cult-hero.png": [
+64,
+64,
+29,
+32,
+35,
+32
+],
+"/assets/tasks/cyclops.png": [
+64,
+64,
+3,
+0,
+58,
+63
+],
+"/assets/tasks/darklight-core.png": [
+64,
+64,
+32,
+32,
+32,
+32
+],
+"/assets/tasks/deathling.png": [
+64,
+64,
+0,
+19,
+63,
+45
+],
+"/assets/tasks/deep-desert.png": [
+64,
+64,
+27,
+30,
+37,
+34
+],
+"/assets/tasks/deepling.png": [
+64,
+64,
+4,
+6,
+60,
+56
+],
+"/assets/tasks/dragon-dragon-lord.png": [
+64,
+64,
+0,
+2,
+64,
+62
+],
+"/assets/tasks/draken.png": [
+64,
+64,
+2,
+11,
+62,
+53
+],
+"/assets/tasks/dwarfs.png": [
+32,
+32,
+5,
+3,
+26,
+29
+],
+"/assets/tasks/dworcs.png": [
+64,
+64,
+19,
+32,
+42,
+32
+],
+"/assets/tasks/earth-library.png": [
+64,
+64,
+13,
+4,
+49,
+56
+],
+"/assets/tasks/ebb-and-flow.png": [
+64,
+64,
+23,
+10,
+39,
+51
+],
+"/assets/tasks/elves.png": [
+32,
+32,
+1,
+0,
+31,
+32
+],
+"/assets/tasks/energy-library.png": [
+64,
+64,
+13,
+4,
+49,
+56
+],
+"/assets/tasks/exotic-cave.png": [
+64,
+64,
+5,
+3,
+57,
+61
+],
+"/assets/tasks/falcon-bastion.png": [
+64,
+64,
+23,
+30,
+38,
+33
+],
+"/assets/tasks/ferumbras-seal.png": [
+64,
+64,
+0,
+11,
+61,
+53
+],
+"/assets/tasks/feyrist-nightmare.png": [
+32,
+32,
+1,
+6,
+29,
+26
+],
+"/assets/tasks/fire-library.png": [
+64,
+64,
+13,
+4,
+49,
+56
+],
+"/assets/tasks/forest-of-life.png": [
+64,
+64,
+0,
+8,
+63,
+55
+],
+"/assets/tasks/frost-dragon.png": [
+64,
+64,
+2,
+0,
+62,
+64
+],
+"/assets/tasks/furious-crater.png": [
+64,
+64,
+22,
+20,
+41,
+37
+],
+"/assets/tasks/giant-spider.png": [
+64,
+64,
+16,
+12,
+48,
+52
+],
+"/assets/tasks/gloom-pillars.png": [
+64,
+64,
+3,
+18,
+61,
+46
+],
+"/assets/tasks/glooth.png": [
+64,
+64,
+30,
+31,
+34,
+33
+],
+"/assets/tasks/goblins.png": [
+64,
+64,
+32,
+35,
+32,
+29
+],
+"/assets/tasks/great-pearl.png": [
+64,
+64,
+26,
+20,
+38,
+44
+],
+"/assets/tasks/grim-reaper.png": [
+64,
+64,
+16,
+21,
+47,
+41
+],
+"/assets/tasks/ice-library.png": [
+64,
+64,
+13,
+4,
+49,
+56
+],
+"/assets/tasks/iksupan.png": [
+64,
+64,
+15,
+18,
+49,
+46
+],
+"/assets/tasks/ingol.png": [
+64,
+64,
+24,
+22,
+40,
+42
+],
+"/assets/tasks/isle-of-ada.png": [
+64,
+64,
+26,
+27,
+33,
+37
+],
+"/assets/tasks/issavi-goanna.png": [
+64,
+64,
+8,
+0,
+51,
+61
+],
+"/assets/tasks/jaded-roots.png": [
+64,
+64,
+6,
+11,
+55,
+53
+],
+"/assets/tasks/kilmaresh-deeper.png": [
+64,
+64,
+24,
+31,
+38,
+33
+],
+"/assets/tasks/kilmaresh-ogres.png": [
+64,
+64,
+0,
+11,
+62,
+51
+],
+"/assets/tasks/lizards.png": [
+64,
+64,
+8,
+0,
+54,
+64
+],
+"/assets/tasks/lost-soul.png": [
+64,
+64,
+8,
+14,
+49,
+47
+],
+"/assets/tasks/lycanthrope.png": [
+64,
+64,
+21,
+12,
+38,
+45
+],
+"/assets/tasks/mirrored-nightmare.png": [
+64,
+64,
+12,
+17,
+48,
+47
+],
+"/assets/tasks/monster-graveyard.png": [
+64,
+64,
+19,
+14,
+44,
+50
+],
+"/assets/tasks/moon-goddess.png": [
+64,
+64,
+12,
+11,
+51,
+53
+],
+"/assets/tasks/mota.png": [
+64,
+64,
+25,
+23,
+39,
+41
+],
+"/assets/tasks/mutated.png": [
+64,
+64,
+29,
+33,
+35,
+31
+],
+"/assets/tasks/nightmare.png": [
+64,
+64,
+22,
+20,
+42,
+44
+],
+"/assets/tasks/nimmersatt-s.png": [
+64,
+64,
+1,
+15,
+63,
+49
+],
+"/assets/tasks/norcferatu-fortress.png": [
+64,
+64,
+23,
+37,
+39,
+27
+],
+"/assets/tasks/oramond.png": [
+64,
+64,
+12,
+8,
+52,
+56
+],
+"/assets/tasks/orcs.png": [
+32,
+32,
+1,
+0,
+30,
+32
+],
+"/assets/tasks/outter-crypt.png": [
+64,
+64,
+6,
+2,
+58,
+61
+],
+"/assets/tasks/pirat.png": [
+64,
+64,
+31,
+31,
+29,
+31
+],
+"/assets/tasks/pirates.png": [
+64,
+64,
+20,
+30,
+44,
+34
+],
+"/assets/tasks/podzilla-bottom.png": [
+64,
+64,
+1,
+2,
+62,
+62
+],
+"/assets/tasks/podzilla-stalk.png": [
+64,
+64,
+2,
+13,
+61,
+48
+],
+"/assets/tasks/prison.png": [
+64,
+64,
+14,
+11,
+49,
+53
+],
+"/assets/tasks/putrefactory.png": [
+32,
+32,
+2,
+2,
+28,
+29
+],
+"/assets/tasks/quara.png": [
+64,
+64,
+22,
+14,
+42,
+50
+],
+"/assets/tasks/radiant-ascendancy.png": [
+64,
+64,
+28,
+23,
+31,
+40
+],
+"/assets/tasks/radiant-skyhold.png": [
+64,
+64,
+13,
+27,
+46,
+37
+],
+"/assets/tasks/rotten-wasteland.png": [
+64,
+64,
+15,
+25,
+47,
+38
+],
+"/assets/tasks/rotworms.png": [
+64,
+64,
+33,
+33,
+30,
+30
+],
+"/assets/tasks/ruins-of-nuur.png": [
+64,
+64,
+11,
+9,
+49,
+55
+],
+"/assets/tasks/salt-cave.png": [
+64,
+64,
+12,
+9,
+48,
+55
+],
+"/assets/tasks/scarabs.png": [
+64,
+64,
+11,
+10,
+51,
+54
+],
+"/assets/tasks/sparkling-pools.png": [
+64,
+64,
+18,
+13,
+43,
+51
+],
+"/assets/tasks/sphinx-crypt-warden.png": [
+64,
+64,
+8,
+0,
+51,
+61
+],
+"/assets/tasks/summer-court.png": [
+64,
+64,
+29,
+26,
+34,
+33
+],
+"/assets/tasks/the-hive.png": [
+64,
+64,
+14,
+8,
+49,
+56
+],
+"/assets/tasks/the-void.png": [
+64,
+64,
+3,
+18,
+61,
+46
+],
+"/assets/tasks/tombs.png": [
+64,
+64,
+33,
+32,
+31,
+32
+],
+"/assets/tasks/trolls.png": [
+64,
+64,
+28,
+31,
+36,
+33
+],
+"/assets/tasks/true-asura.png": [
+64,
+64,
+19,
+17,
+40,
+45
+],
+"/assets/tasks/unhallowed-crypt.png": [
+64,
+64,
+2,
+2,
+62,
+61
+],
+"/assets/tasks/warzone-1-2-and-3.png": [
+64,
+64,
+2,
+0,
+62,
+63
+],
+"/assets/tasks/warzone-4-5-and-6.png": [
+64,
+64,
+30,
+18,
+32,
+46
+],
+"/assets/tasks/warzone-7.png": [
+64,
+64,
+2,
+10,
+62,
+49
+],
+"/assets/tasks/warzone-8.png": [
+64,
+64,
+14,
+15,
+48,
+43
+],
+"/assets/tasks/warzone-9.png": [
+64,
+64,
+11,
+7,
+53,
+56
+],
+"/assets/tasks/were-creatures.png": [
+64,
+64,
+20,
+24,
+41,
+40
+],
+"/assets/tasks/werecrocodile.png": [
+64,
+64,
+11,
+8,
+52,
+56
+],
+"/assets/tasks/werehyaena.png": [
+64,
+64,
+21,
+25,
+40,
+38
+],
+"/assets/tasks/weretiger.png": [
+64,
+64,
+11,
+16,
+51,
+45
+],
+"/assets/tasks/winter-court.png": [
+64,
+64,
+29,
+26,
+34,
+33
+],
+"/assets/tasks/wyrm.png": [
+64,
+64,
+13,
+5,
+51,
+59
+]
+}

@@ -1,4 +1,5 @@
 import { ROOM_NUMBER } from "../data";
+import ICON_BOUNDS from "../data/icon-bounds.json";
 
 export const fmt = (n) => (n == null ? "—" : Number(n).toLocaleString("pt-BR"));
 
@@ -23,10 +24,29 @@ export function parseReward(r) {
   return { text: `${short(Number(m[1].replaceAll(".", "")))} ${m[2]}`, icon: REWARD_ICONS[m[2]] };
 }
 
+const ICON = 32;
+
+// Os sprites vêm em telas de 32 ou 64px com o desenho em posições variadas.
+// Enquadra cada ícone pela área desenhada (icon-bounds.json) pra todos ficarem do mesmo tamanho.
+function iconStyle(src) {
+  const b = ICON_BOUNDS[src];
+  if (!b) return { width: ICON, height: ICON, left: 0, top: 0 };
+  const [nw, nh, x, y, w, h] = b;
+  const s = Math.min(ICON / w, ICON / h, 2);
+  return {
+    width: nw * s,
+    height: nh * s,
+    left: (ICON - w * s) / 2 - x * s,
+    top: (ICON - h * s) / 2 - y * s,
+  };
+}
+
 export function TaskCell({ task }) {
   return (
     <div className="task">
-      <img src={task.gif} alt={task.task} loading="lazy" />
+      <span className="task-icon">
+        <img src={task.gif} alt={task.task} loading="lazy" style={iconStyle(task.gif)} />
+      </span>
       {task.task}
     </div>
   );

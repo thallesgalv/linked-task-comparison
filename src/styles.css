@@ -78,7 +78,8 @@ td.num { color: var(--muted); font-variant-numeric: tabular-nums; width: 1%; }
 td.qty { font-variant-numeric: tabular-nums; white-space: nowrap; }
 
 .task { display: flex; align-items: center; gap: 6px; font-weight: 600; white-space: nowrap; }
-.task img { width: 32px; height: 32px; object-fit: contain; image-rendering: pixelated; }
+.task-icon { position: relative; flex-shrink: 0; width: 32px; height: 32px; }
+.task-icon img { position: absolute; max-width: none; image-rendering: pixelated; }
 
 .monsters { display: block; min-width: 260px; max-width: 560px; color: var(--muted); }
 
