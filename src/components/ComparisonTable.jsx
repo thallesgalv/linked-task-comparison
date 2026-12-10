@@ -32,8 +32,7 @@ export default function ComparisonTable({ rows }) {
             <td className="num">{n.id}</td>
             <td><RoomCell room={n.room} /></td>
             <td>
-              <TaskCell task={n} />
-              {!o && <span className="tag-new">inédita</span>}
+              <TaskCell task={n}>{!o && <span className="tag-new">inédita</span>}</TaskCell>
               {o && norm(o.task) !== norm(n.task) && <span className="was">antes: {o.task}</span>}
             </td>
             <td className="qty">{fmt(n.qty)}</td>

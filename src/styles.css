@@ -121,3 +121,4 @@ tbody tr.unprecedented:hover { background: #22344a; }
 .comparison .rewards { min-width: 120px; max-width: 200px; }
 .comparison .task { white-space: normal; min-width: 130px; }
 .comparison thead th { white-space: normal; }
+.task .tag-new { margin-top: 0; white-space: nowrap; }

@@ -42,13 +42,14 @@ function iconStyle(src) {
   };
 }
 
-export function TaskCell({ task }) {
+export function TaskCell({ task, children }) {
   return (
     <div className="task">
       <span className="task-icon">
         <img src={task.gif} alt={task.task} loading="lazy" style={iconStyle(task.gif)} />
       </span>
       {task.task}
+      {children}
     </div>
   );
 }
