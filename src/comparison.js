@@ -47,5 +47,6 @@ export function summarize(tasks, rooms) {
     exp: sumReward(tasks, "reward", EXP),
     repeatExp: sumReward(tasks, "repeatableReward", EXP),
     gold: sumReward(tasks, "reward", GOLD),
+    repeatGold: sumReward(tasks, "repeatableReward", GOLD),
   };
 }

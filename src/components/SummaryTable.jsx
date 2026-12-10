@@ -1,25 +1,26 @@
-import { fmt } from "./cells";
+import { fmt, short } from "./cells";
 
 const METRICS = [
   ["tasks", "Tasks"],
   ["rooms", "Salas"],
-  ["kills", "Kills totais (todas as tasks)"],
-  ["avgKills", "Média de kills por task"],
-  ["maxKills", "Maior task (kills)"],
-  ["exp", "EXP total na 1ª conclusão"],
-  ["repeatExp", "EXP total nas repetições"],
-  ["gold", "Gold total na 1ª conclusão"],
+  ["kills", "Kills totais (todas as tasks)", short],
+  ["avgKills", "Média de kills por task", short],
+  ["maxKills", "Maior task (kills)", short],
+  ["exp", "EXP total na 1ª conclusão", short],
+  ["repeatExp", "EXP total nas repetições", short],
+  ["gold", "Gold total na 1ª conclusão", short],
+  ["repeatGold", "Gold total nas repetições", short],
 ];
 
-function Delta({ before, after }) {
-  if (!before) return <span className="empty">—</span>;
+function Delta({ before, after, format }) {
+  if (!before) return <span className="empty">{after ? `novo (+${format(after)})` : "—"}</span>;
   const diff = after - before;
   const pct = (diff / before) * 100;
   const sign = diff > 0 ? "+" : "";
   return (
     <span className={`delta ${diff > 0 ? "pos" : diff < 0 ? "neg" : ""}`}>
       {sign}
-      {pct.toLocaleString("pt-BR", { maximumFractionDigits: 1 })}% <span className="raw">({sign}{fmt(diff)})</span>
+      {pct.toLocaleString("pt-BR", { maximumFractionDigits: 1 })}% <span className="raw">({sign}{format(diff)})</span>
     </span>
   );
 }
@@ -36,12 +37,12 @@ export default function SummaryTable({ before, after, counts }) {
         </tr>
       </thead>
       <tbody>
-        {METRICS.map(([k, label]) => (
+        {METRICS.map(([k, label, format = fmt]) => (
           <tr key={k}>
             <td>{label}</td>
-            <td className="qty">{fmt(before[k])}</td>
-            <td className="qty">{fmt(after[k])}</td>
-            <td className="qty"><Delta before={before[k]} after={after[k]} /></td>
+            <td className="qty">{format(before[k])}</td>
+            <td className="qty">{format(after[k])}</td>
+            <td className="qty"><Delta before={before[k]} after={after[k]} format={format} /></td>
           </tr>
         ))}
         <tr>

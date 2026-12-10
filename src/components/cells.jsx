@@ -5,9 +5,10 @@ export const fmt = (n) => (n == null ? "—" : Number(n).toLocaleString("pt-BR")
 
 export const Empty = () => <span className="empty">—</span>;
 
-// 5.000 -> 5k · 1.300.000 -> 1.3kk
+// 5.000 -> 5k · 1.300.000 -> 1.3kk · 6.821.641.000 -> 6.82kkk
 export function short(n) {
-  const [div, suffix] = n >= 1e6 ? [1e6, "kk"] : n >= 1e3 ? [1e3, "k"] : [1, ""];
+  const a = Math.abs(n);
+  const [div, suffix] = a >= 1e9 ? [1e9, "kkk"] : a >= 1e6 ? [1e6, "kk"] : a >= 1e3 ? [1e3, "k"] : [1, ""];
   return `${+(n / div).toFixed(2)}${suffix}`;
 }
 
