@@ -1,11 +1,23 @@
 import { useEffect, useState } from "react";
 import { OLD_TASKS, NEW_TASKS, OLD_ROOMS, NEW_ROOMS } from "./data";
 import TaskTable from "./components/TaskTable";
+import ComparisonTable from "./components/ComparisonTable";
+import SummaryTable from "./components/SummaryTable";
+import { buildComparison, summarize } from "./comparison";
+
+const ROWS = buildComparison(OLD_TASKS, NEW_TASKS);
+const matchedOld = new Set(ROWS.map((r) => r.old).filter(Boolean));
+const COUNTS = {
+  kept: matchedOld.size,
+  unprecedented: ROWS.filter((r) => !r.old).length,
+  removed: OLD_TASKS.length - matchedOld.size,
+};
+const SUMMARY = { before: summarize(OLD_TASKS, OLD_ROOMS), after: summarize(NEW_TASKS, NEW_ROOMS) };
 
 const TABS = {
   comparison: {
     label: "Comparison",
-    subtitle: "",
+    subtitle: `Old × New · linhas destacadas são tasks inéditas`,
     notice: "",
   },
   old: {
@@ -85,7 +97,6 @@ export default function App() {
             <h1>{current.label}</h1>
             {current.subtitle && <p className="subtitle">{current.subtitle}</p>}
           </div>
-          {!isComparison && (
           <div className="filters">
             <input
               type="search"
@@ -102,10 +113,21 @@ export default function App() {
               ))}
             </select>
           </div>
-          )}
         </header>
         {current.notice && <div className="notice">{current.notice}</div>}
-        {!isComparison && (
+        {isComparison ? (
+          <>
+            <h2>Resumo</h2>
+            <div className="table-wrap summary-wrap">
+              <SummaryTable {...SUMMARY} counts={COUNTS} />
+            </div>
+            <p className="footnote">EXP da Old é "EXP x Rate"; a wiki da New mostra só "EXP". Os totais somam os números como estão.</p>
+            <h2>Tasks da New</h2>
+            <div className="table-wrap">
+              <ComparisonTable rows={ROWS.filter((r) => matches(r.new, q, room))} />
+            </div>
+          </>
+        ) : (
           <div className="table-wrap">
             <TaskTable tasks={list.filter((t) => matches(t, q, room))} />
           </div>

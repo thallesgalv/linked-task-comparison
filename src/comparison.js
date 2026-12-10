@@ -1,27 +1,51 @@
-const key = (t) => t.task.trim().toLowerCase();
-const sameList = (a = [], b = []) => a.length === b.length && a.every((x, i) => x === b[i]);
+export const norm = (s) => s.trim().toLowerCase().replace(/(e?s)$/, "");
 
-function isChanged(o, n) {
-  return (
-    o.qty !== n.qty ||
-    o.room !== n.room ||
-    !sameList(o.reward, n.reward) ||
-    !sameList(o.repeatableReward, n.repeatableReward) ||
-    !sameList(o.monsters.map((m) => m.name), n.monsters.map((m) => m.name))
-  );
+// Tasks que mudaram de nome na New mas são as mesmas da Old (mesmos monstros).
+// Junções e divisões (ex.: "Dragon & Dragon Lord", "Warzone 7") ficam como inéditas.
+const RENAMED = {
+  "Elves": "Elf",
+  "Classic Minotaurs": "Minotaur",
+  "Mutated": "Mutated Humans",
+  "Cult & Hero": "Cult",
+  "Were Creatures": "Wereboar",
+  "Kilmaresh Ogres": "Kilmaresh Mountains",
+  "Buried Cathedral": "Spectre",
+  "Warzone 1, 2 and 3": "Warzone 1 2 3",
+  "Warzone 4, 5 and 6": "Warzone 4 5 6",
+};
+
+// Uma linha por task da New, com a task correspondente da Old (ou null se for inédita).
+export function buildComparison(oldTasks, newTasks) {
+  const oldByKey = new Map(oldTasks.map((t) => [norm(t.task), t]));
+  return newTasks.map((n) => ({
+    new: n,
+    old: oldByKey.get(norm(RENAMED[n.task] ?? n.task)) ?? null,
+  }));
 }
 
-// Junta old e new pelo nome da task.
-export function buildComparison(oldTasks, newTasks) {
-  const newByKey = new Map(newTasks.map((t) => [key(t), t]));
-  const oldKeys = new Set(oldTasks.map(key));
+// Soma os valores de recompensas no formato "1.000 EXP" / "1.000 Gold Coins".
+function sumReward(tasks, field, re) {
+  let total = 0;
+  for (const t of tasks)
+    for (const r of t[field] ?? []) {
+      const m = r.match(re);
+      if (m) total += Number(m[1].replaceAll(".", ""));
+    }
+  return total;
+}
+const EXP = /^([\d.]+) EXP/;
+const GOLD = /^([\d.]+) Gold Coins$/;
 
-  const rows = oldTasks.map((o) => {
-    const n = newByKey.get(key(o)) || null;
-    return { key: key(o), old: o, new: n, status: !n ? "old-only" : isChanged(o, n) ? "changed" : "same" };
-  });
-  for (const n of newTasks) {
-    if (!oldKeys.has(key(n))) rows.push({ key: key(n), old: null, new: n, status: "new-only" });
-  }
-  return rows;
+export function summarize(tasks, rooms) {
+  const kills = tasks.reduce((s, t) => s + t.qty, 0);
+  return {
+    tasks: tasks.length,
+    rooms: Object.keys(rooms).length,
+    kills,
+    avgKills: Math.round(kills / tasks.length),
+    maxKills: Math.max(...tasks.map((t) => t.qty)),
+    exp: sumReward(tasks, "reward", EXP),
+    repeatExp: sumReward(tasks, "repeatableReward", EXP),
+    gold: sumReward(tasks, "reward", GOLD),
+  };
 }

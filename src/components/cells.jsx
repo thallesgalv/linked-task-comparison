@@ -61,12 +61,3 @@ export function RoomCell({ room }) {
     </span>
   );
 }
-
-export function Diff({ old, next, changed }) {
-  return (
-    <div className={`diff ${changed ? "changed" : ""}`}>
-      <div className="old">{old}</div>
-      <div className="new">{next}</div>
-    </div>
-  );
-}

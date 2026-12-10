@@ -1,27 +1,40 @@
-import { TaskCell, RewardList, RoomCell, Diff, fmt } from "./cells";
+import { norm } from "../comparison";
+import { TaskCell, RewardList, RoomCell, Empty, fmt } from "./cells";
 
-const STATUS = {
-  same: "Igual",
-  changed: "Alterada",
-  "old-only": "Só na Old",
-  "new-only": "Nova",
-};
-
-const sameList = (a = [], b = []) => a.length === b.length && a.every((x, i) => x === b[i]);
-
-// Renderiza o valor de um lado só, ou Old/New lado a lado quando a task existe nas duas.
-function Compare({ row, render, equal }) {
-  const { old: o, new: n } = row;
-  if (!o || !n) return render(o || n);
-  return <Diff old={render(o)} next={render(n)} changed={!equal(o, n)} />;
+// "+50% (+1.000)" — mais kills em vermelho, menos em verde.
+function KillDiff({ now, before }) {
+  if (before == null) return <Empty />;
+  const diff = now - before;
+  const pct = (diff / before) * 100;
+  const sign = diff > 0 ? "+" : "";
+  const cls = diff > 0 ? "up" : diff < 0 ? "down" : "";
+  return (
+    <span className={`kill-diff ${cls}`}>
+      {sign}
+      {pct.toLocaleString("pt-BR", { maximumFractionDigits: 1 })}%{" "}
+      <span className="raw">({sign}{fmt(diff)})</span>
+    </span>
+  );
 }
+
+function Rewards({ task }) {
+  if (!task) return <Empty />;
+  return (
+    <>
+      <RewardList items={task.reward} kind="first" />
+      {task.repeatableReward?.length > 0 && <RewardList items={task.repeatableReward} kind="repeat" />}
+    </>
+  );
+}
+
+const HEADERS = ["#", "Room", "Task", "Qtd", "Qtd anterior", "Diferença", "Recompensa atual", "Recompensa anterior"];
 
 export default function ComparisonTable({ rows }) {
   return (
-    <table>
+    <table className="comparison">
       <thead>
         <tr>
-          {["#", "Task", "Qtd", "Reward", "Repeatable Reward", "Room", "Status"].map((h) => (
+          {HEADERS.map((h) => (
             <th key={h}>{h}</th>
           ))}
         </tr>
@@ -29,26 +42,23 @@ export default function ComparisonTable({ rows }) {
       <tbody>
         {rows.length === 0 && (
           <tr className="no-rows">
-            <td colSpan={7}>Nenhuma task encontrada.</td>
+            <td colSpan={HEADERS.length}>Nenhuma task encontrada.</td>
           </tr>
         )}
-        {rows.map((row, i) => (
-          <tr key={row.key}>
-            <td className="num">{i + 1}</td>
-            <td><TaskCell task={row.old || row.new} /></td>
-            <td className="qty">
-              <Compare row={row} render={(t) => fmt(t.qty)} equal={(a, b) => a.qty === b.qty} />
-            </td>
+        {rows.map(({ new: n, old: o }) => (
+          <tr key={`${n.room}-${n.id}`} className={o ? "" : "unprecedented"}>
+            <td className="num">{n.id}</td>
+            <td><RoomCell room={n.room} /></td>
             <td>
-              <Compare row={row} render={(t) => <RewardList items={t.reward} kind="first" />} equal={(a, b) => sameList(a.reward, b.reward)} />
+              <TaskCell task={n} />
+              {!o && <span className="tag-new">inédita</span>}
+              {o && norm(o.task) !== norm(n.task) && <span className="was">antes: {o.task}</span>}
             </td>
-            <td>
-              <Compare row={row} render={(t) => <RewardList items={t.repeatableReward} kind="repeat" />} equal={(a, b) => sameList(a.repeatableReward, b.repeatableReward)} />
-            </td>
-            <td>
-              <Compare row={row} render={(t) => <RoomCell room={t.room} />} equal={(a, b) => a.room === b.room} />
-            </td>
-            <td><span className={`badge ${row.status}`}>{STATUS[row.status]}</span></td>
+            <td className="qty">{fmt(n.qty)}</td>
+            <td className="qty muted">{o ? fmt(o.qty) : <Empty />}</td>
+            <td className="qty"><KillDiff now={n.qty} before={o?.qty} /></td>
+            <td><Rewards task={n} /></td>
+            <td className="muted-rewards"><Rewards task={o} /></td>
           </tr>
         ))}
       </tbody>
