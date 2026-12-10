@@ -40,13 +40,12 @@ export function RewardList({ items, kind }) {
   if (!items?.length) return <Empty />;
   return (
     <span className={`rewards reward-${kind}`}>
-      {items.map((r, i) => {
+      {items.map((r) => {
         const { text, icon } = parseReward(r);
         return (
           <span key={r} className="reward">
             {icon && <img src={icon} alt="" />}
             {text}
-            {i < items.length - 1 && ", "}
           </span>
         );
       })}

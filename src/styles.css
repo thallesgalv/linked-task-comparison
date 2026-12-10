@@ -82,10 +82,10 @@ td.qty { font-variant-numeric: tabular-nums; white-space: nowrap; }
 
 .monsters { display: block; min-width: 260px; max-width: 560px; color: var(--muted); }
 
-.rewards { display: block; min-width: 160px; }
+.rewards { display: block; min-width: 160px; max-width: 300px; }
 .reward-first { color: var(--green); }
 .reward-repeat { color: var(--blue); }
-.reward { white-space: nowrap; }
+.reward { display: block; }
 .reward img { width: 18px; height: 18px; object-fit: contain; vertical-align: -4px; margin-right: 3px; image-rendering: pixelated; }
 .empty { color: var(--muted); }
 
