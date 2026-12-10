@@ -1,9 +1,12 @@
 import { norm } from "../comparison";
 import { TaskCell, RewardList, RoomCell, Empty, Delta, fmt } from "./cells";
 
+// Task Coins ficam de fora da comparação.
+const isTaskCoin = (r) => /^\d+x .*Task Coin$/.test(r);
+
 function Rewards({ task, field, kind }) {
   if (!task) return <Empty />;
-  return <RewardList items={task[field]} kind={kind} />;
+  return <RewardList items={task[field].filter((r) => !isTaskCoin(r))} kind={kind} />;
 }
 
 const HEADERS = ["#", "Room", "Task", "Qtd", "Qtd anterior", "Diferença", "Recompensa atual", "Recompensa anterior", "Repetível atual", "Repetível anterior"];
