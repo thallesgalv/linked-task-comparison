@@ -1,21 +1,5 @@
 import { norm } from "../comparison";
-import { TaskCell, RewardList, RoomCell, Empty, fmt } from "./cells";
-
-// "+50% (+1.000)" — mais kills em vermelho, menos em verde.
-function KillDiff({ now, before }) {
-  if (before == null) return <Empty />;
-  const diff = now - before;
-  const pct = (diff / before) * 100;
-  const sign = diff > 0 ? "+" : "";
-  const cls = diff > 0 ? "up" : diff < 0 ? "down" : "";
-  return (
-    <span className={`kill-diff ${cls}`}>
-      {sign}
-      {pct.toLocaleString("pt-BR", { maximumFractionDigits: 1 })}%{" "}
-      <span className="raw">({sign}{fmt(diff)})</span>
-    </span>
-  );
-}
+import { TaskCell, RewardList, RoomCell, Empty, Delta, fmt } from "./cells";
 
 function Rewards({ task, field, kind }) {
   if (!task) return <Empty />;
@@ -51,7 +35,7 @@ export default function ComparisonTable({ rows }) {
             </td>
             <td className="qty">{fmt(n.qty)}</td>
             <td className="qty muted">{o ? fmt(o.qty) : <Empty />}</td>
-            <td className="qty"><KillDiff now={n.qty} before={o?.qty} /></td>
+            <td className="qty"><Delta before={o?.qty} after={n.qty} /></td>
             <td><Rewards task={n} field="reward" kind="first" /></td>
             <td className="muted-rewards"><Rewards task={o} field="reward" kind="first" /></td>
             <td><Rewards task={n} field="repeatableReward" kind="repeat" /></td>

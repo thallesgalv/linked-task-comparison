@@ -1,4 +1,4 @@
-import { fmt, short } from "./cells";
+import { fmt, short, Delta } from "./cells";
 
 const METRICS = [
   ["tasks", "Tasks"],
@@ -11,19 +11,6 @@ const METRICS = [
   ["gold", "Gold total na 1ª conclusão", short],
   ["repeatGold", "Gold total nas repetições", short],
 ];
-
-function Delta({ before, after, format }) {
-  if (!before) return <span className="empty">{after ? `novo (+${format(after)})` : "—"}</span>;
-  const diff = after - before;
-  const pct = (diff / before) * 100;
-  const sign = diff > 0 ? "+" : "";
-  return (
-    <span className={`delta ${diff > 0 ? "pos" : diff < 0 ? "neg" : ""}`}>
-      {sign}
-      {pct.toLocaleString("pt-BR", { maximumFractionDigits: 1 })}% <span className="raw">({sign}{format(diff)})</span>
-    </span>
-  );
-}
 
 export default function SummaryTable({ before, after, counts }) {
   return (

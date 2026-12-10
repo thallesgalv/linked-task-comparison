@@ -98,10 +98,11 @@ h2 { font-size: 15px; margin: 20px 0 8px; color: var(--muted); text-transform: u
 .muted-rewards .rewards { opacity: .65; }
 .rewards + .rewards { margin-top: 2px; }
 
-.kill-diff.up, .delta.pos { color: var(--red); }
-.kill-diff.down, .delta.neg { color: var(--green); }
+.delta { white-space: nowrap; }
+.delta.up { color: var(--red); }
+.delta.down { color: var(--green); }
+.delta.same { color: var(--muted); }
 .raw { color: var(--muted); font-size: 12px; }
-.summary .delta.pos, .summary .delta.neg { color: var(--accent); }
 
 tbody tr.unprecedented { background: #1c2a3a; }
 tbody tr.unprecedented:hover { background: #22344a; }
