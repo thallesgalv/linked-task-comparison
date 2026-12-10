@@ -1,4 +1,3 @@
-import { norm } from "../comparison";
 import { TaskCell, RewardList, RoomCell, Empty, Delta, fmt } from "./cells";
 
 // Task Coins ficam de fora da comparação.
@@ -33,7 +32,6 @@ export default function ComparisonTable({ rows }) {
             <td><RoomCell room={n.room} /></td>
             <td>
               <TaskCell task={n}>{!o && <span className="tag-new">inédita</span>}</TaskCell>
-              {o && norm(o.task) !== norm(n.task) && <span className="was">antes: {o.task}</span>}
             </td>
             <td className="qty">{fmt(n.qty)}</td>
             <td className="qty muted">{o ? fmt(o.qty) : <Empty />}</td>
