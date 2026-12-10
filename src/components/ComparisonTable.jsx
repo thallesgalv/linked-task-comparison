@@ -17,17 +17,12 @@ function KillDiff({ now, before }) {
   );
 }
 
-function Rewards({ task }) {
+function Rewards({ task, field, kind }) {
   if (!task) return <Empty />;
-  return (
-    <>
-      <RewardList items={task.reward} kind="first" />
-      {task.repeatableReward?.length > 0 && <RewardList items={task.repeatableReward} kind="repeat" />}
-    </>
-  );
+  return <RewardList items={task[field]} kind={kind} />;
 }
 
-const HEADERS = ["#", "Room", "Task", "Qtd", "Qtd anterior", "Diferença", "Recompensa atual", "Recompensa anterior"];
+const HEADERS = ["#", "Room", "Task", "Qtd", "Qtd anterior", "Diferença", "Recompensa atual", "Recompensa anterior", "Repetível atual", "Repetível anterior"];
 
 export default function ComparisonTable({ rows }) {
   return (
@@ -57,8 +52,10 @@ export default function ComparisonTable({ rows }) {
             <td className="qty">{fmt(n.qty)}</td>
             <td className="qty muted">{o ? fmt(o.qty) : <Empty />}</td>
             <td className="qty"><KillDiff now={n.qty} before={o?.qty} /></td>
-            <td><Rewards task={n} /></td>
-            <td className="muted-rewards"><Rewards task={o} /></td>
+            <td><Rewards task={n} field="reward" kind="first" /></td>
+            <td className="muted-rewards"><Rewards task={o} field="reward" kind="first" /></td>
+            <td><Rewards task={n} field="repeatableReward" kind="repeat" /></td>
+            <td className="muted-rewards"><Rewards task={o} field="repeatableReward" kind="repeat" /></td>
           </tr>
         ))}
       </tbody>

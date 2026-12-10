@@ -117,3 +117,6 @@ tbody tr.unprecedented:hover { background: #22344a; }
   .filters input { width: 100%; }
 }
 .footnote { margin: 6px 0 0; font-size: 12px; color: var(--muted); }
+.comparison .rewards { min-width: 120px; max-width: 200px; }
+.comparison .task { white-space: normal; min-width: 130px; }
+.comparison thead th { white-space: normal; }
