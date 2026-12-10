@@ -1,11 +1,11 @@
-import { TaskCell, RewardList, RoomCell, Empty, Delta, fmt } from "./cells";
+import { TaskCell, RewardList, RoomCell, Empty, Delta, fmt, short } from "./cells";
 
 // Task Coins ficam de fora da comparação.
 const isTaskCoin = (r) => /^\d+x .*Task Coin$/.test(r);
 
 function Rewards({ task, field, kind }) {
   if (!task) return <Empty />;
-  return <RewardList items={task[field].filter((r) => !isTaskCoin(r))} kind={kind} />;
+  return <RewardList items={task[field].filter((r) => !isTaskCoin(r))} kind={kind} compact />;
 }
 
 const HEADERS = ["#", "Room", "Task", "Qtd", "Qtd anterior", "Diferença", "Recompensa atual", "Recompensa anterior", "Repetível atual", "Repetível anterior"];
@@ -35,7 +35,7 @@ export default function ComparisonTable({ rows }) {
             </td>
             <td className="qty">{fmt(n.qty)}</td>
             <td className="qty muted">{o ? fmt(o.qty) : <Empty />}</td>
-            <td className="qty"><Delta before={o?.qty} after={n.qty} /></td>
+            <td className="qty"><Delta before={o?.qty} after={n.qty} format={short} /></td>
             <td><Rewards task={n} field="reward" kind="first" /></td>
             <td className="muted-rewards"><Rewards task={o} field="reward" kind="first" /></td>
             <td><Rewards task={n} field="repeatableReward" kind="repeat" /></td>

@@ -58,16 +58,30 @@ export function MonstersCell({ monsters }) {
   return <span className="monsters">{monsters.map((m) => m.name).join(", ")}</span>;
 }
 
-export function RewardList({ items, kind }) {
+const SOULBOUND = " (Soulbound)";
+
+// Ícone de corrente no lugar do texto "(Soulbound)".
+const SoulboundIcon = () => (
+  <svg className="soulbound" viewBox="0 0 24 24" aria-label="Soulbound" role="img">
+    <title>Soulbound</title>
+    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+  </svg>
+);
+
+// compact: troca "(Soulbound)" pelo ícone.
+export function RewardList({ items, kind, compact = false }) {
   if (!items?.length) return <Empty />;
   return (
     <span className={`rewards reward-${kind}`}>
       {items.map((r) => {
-        const { text, icon } = parseReward(r);
+        const soulbound = compact && r.endsWith(SOULBOUND);
+        const { text, icon } = parseReward(soulbound ? r.slice(0, -SOULBOUND.length) : r);
         return (
           <span key={r} className="reward">
             {icon && <img src={icon} alt="" />}
             {text}
+            {soulbound && <SoulboundIcon />}
           </span>
         );
       })}
