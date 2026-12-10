@@ -1,6 +1,9 @@
 import { ROOM_NUMBER } from "../data";
 import ICON_BOUNDS from "../data/icon-bounds.json";
 
+// Caminhos "/assets/..." relativos à base do site (no GitHub Pages fica em /<repo>/).
+export const asset = (p) => import.meta.env.BASE_URL + p.replace(/^\//, "");
+
 export const fmt = (n) => (n == null ? "—" : Number(n).toLocaleString("pt-BR"));
 
 export const Empty = () => <span className="empty">—</span>;
@@ -46,7 +49,7 @@ export function TaskCell({ task, children }) {
   return (
     <div className="task">
       <span className="task-icon">
-        <img src={task.gif} alt={task.task} loading="lazy" style={iconStyle(task.gif)} />
+        <img src={asset(task.gif)} alt={task.task} loading="lazy" style={iconStyle(task.gif)} />
       </span>
       {task.task}
       {children}
@@ -79,7 +82,7 @@ export function RewardList({ items, kind, compact = false }) {
         const { text, icon } = parseReward(soulbound ? r.slice(0, -SOULBOUND.length) : r);
         return (
           <span key={r} className="reward">
-            {icon && <img src={icon} alt="" />}
+            {icon && <img src={asset(icon)} alt="" />}
             {text}
             {soulbound && <SoulboundIcon />}
           </span>

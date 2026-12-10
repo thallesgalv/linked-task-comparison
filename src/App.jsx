@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { OLD_TASKS, NEW_TASKS, OLD_ROOMS, NEW_ROOMS } from "./data";
 import TaskTable from "./components/TaskTable";
+import { asset } from "./components/cells";
 import ComparisonTable from "./components/ComparisonTable";
 import SummaryTable from "./components/SummaryTable";
 import { buildComparison, summarize } from "./comparison";
@@ -73,7 +74,7 @@ export default function App() {
     <>
       <aside className="sidebar">
         <div className="brand">
-          <img src="/assets/rooms/n-zoth-chest.gif" alt="" />
+          <img src={asset("/assets/rooms/n-zoth-chest.gif")} alt="" />
           <span>Linked Tasks</span>
         </div>
         <nav>
