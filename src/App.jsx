@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { OLD_TASKS, NEW_TASKS, ROOMS } from "./data";
+import { OLD_TASKS, NEW_TASKS, OLD_ROOMS, NEW_ROOMS } from "./data";
 import TaskTable from "./components/TaskTable";
 
 const TABS = {
@@ -15,7 +15,7 @@ const TABS = {
   },
   new: {
     label: "New Linked Task",
-    subtitle: `${NEW_TASKS.length} tasks`,
+    subtitle: `${NEW_TASKS.length} tasks · fonte: RubinOT Wiki`,
     notice: NEW_TASKS.length ? "" : "Ainda não há dados da New Linked Task. Preencha src/data/new-linked-tasks.json.",
   },
 };
@@ -43,6 +43,9 @@ export default function App() {
     return () => window.removeEventListener("hashchange", onHash);
   }, []);
 
+  // As salas da old e da new são diferentes: limpa o filtro ao trocar de aba.
+  useEffect(() => setRoom(""), [tab]);
+
   useEffect(() => {
     document.title = `${TABS[tab].label} · Linked Tasks`;
   }, [tab]);
@@ -69,7 +72,7 @@ export default function App() {
           ))}
         </nav>
         <footer>
-          Dados da old:{" "}
+          Dados:{" "}
           <a href="https://wiki.rubinot.com/pt-BR/linked-tasks" target="_blank" rel="noopener">
             RubinOT Wiki
           </a>
@@ -92,7 +95,7 @@ export default function App() {
             />
             <select value={room} onChange={(e) => setRoom(e.target.value)}>
               <option value="">Todas as salas</option>
-              {Object.keys(ROOMS).map((r, i) => (
+              {Object.keys(tab === "old" ? OLD_ROOMS : NEW_ROOMS).map((r, i) => (
                 <option key={r} value={r}>
                   {i + 1} · {r}
                 </option>

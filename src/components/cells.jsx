@@ -1,4 +1,4 @@
-import { ROOMS } from "../data";
+import { ROOM_NUMBER } from "../data";
 
 export const fmt = (n) => (n == null ? "—" : Number(n).toLocaleString("pt-BR"));
 
@@ -12,12 +12,13 @@ export function short(n) {
 
 const REWARD_ICONS = {
   "EXP x Rate": "/assets/icons/xp-boost.gif",
+  EXP: "/assets/icons/xp-boost.gif",
   "Gold Coins": "/assets/icons/gold-coin.gif",
 };
 
 // Abrevia EXP e Gold Coins ("5.000 EXP x Rate" -> { text: "5k EXP x Rate", icon }).
 export function parseReward(r) {
-  const m = r.match(/^([\d.]+) (EXP x Rate|Gold Coins)$/);
+  const m = r.match(/^([\d.]+) (EXP x Rate|EXP|Gold Coins)$/);
   if (!m) return { text: r, icon: null };
   return { text: `${short(Number(m[1].replaceAll(".", "")))} ${m[2]}`, icon: REWARD_ICONS[m[2]] };
 }
@@ -52,8 +53,6 @@ export function RewardList({ items, kind }) {
     </span>
   );
 }
-
-const ROOM_NUMBER = Object.fromEntries(Object.keys(ROOMS).map((r, i) => [r, i + 1]));
 
 export function RoomCell({ room }) {
   if (!room) return <Empty />;

@@ -1,1 +1,3571 @@
-[]
+[
+ {
+  "id": 1,
+  "task": "Trolls",
+  "gif": "/assets/tasks/trolls.png",
+  "qty": 100,
+  "monsters": [
+   {
+    "name": "Troll",
+    "gif": "/assets/monsters/troll.gif"
+   },
+   {
+    "name": "Frost Troll",
+    "gif": "/assets/monsters/frost-troll.gif"
+   },
+   {
+    "name": "Swamp Troll",
+    "gif": "/assets/monsters/swamp-troll.gif"
+   },
+   {
+    "name": "Island Troll",
+    "gif": "/assets/monsters/island-troll.gif"
+   }
+  ],
+  "reward": [
+   "4.000 EXP",
+   "20.000 Gold Coins",
+   "1x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "1.200 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 2,
+  "task": "Goblins",
+  "gif": "/assets/tasks/goblins.png",
+  "qty": 100,
+  "monsters": [
+   {
+    "name": "Goblin",
+    "gif": "/assets/monsters/goblin.gif"
+   },
+   {
+    "name": "Goblin Scavenger",
+    "gif": "/assets/monsters/goblin-scavenger.gif"
+   },
+   {
+    "name": "Goblin Assassin",
+    "gif": "/assets/monsters/goblin-assassin.gif"
+   },
+   {
+    "name": "Goblin Leader",
+    "gif": "/assets/monsters/goblin-leader.gif"
+   }
+  ],
+  "reward": [
+   "5.000 EXP",
+   "20.000 Gold Coins",
+   "1x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "1.500 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 3,
+  "task": "Rotworms",
+  "gif": "/assets/tasks/rotworms.png",
+  "qty": 200,
+  "monsters": [
+   {
+    "name": "Rotworm",
+    "gif": "/assets/monsters/rotworm.gif"
+   },
+   {
+    "name": "Carrion Worm",
+    "gif": "/assets/monsters/carrion-worm.gif"
+   }
+  ],
+  "reward": [
+   "8.000 EXP",
+   "1x Prey Wildcard",
+   "1x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "2.400 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 4,
+  "task": "Amazons & Valkyries",
+  "gif": "/assets/tasks/amazons-valkyries.png",
+  "qty": 200,
+  "monsters": [
+   {
+    "name": "Amazon",
+    "gif": "/assets/monsters/amazon.webp"
+   },
+   {
+    "name": "Valkyrie",
+    "gif": "/assets/monsters/valkyrie.webp"
+   },
+   {
+    "name": "Witch",
+    "gif": "/assets/monsters/witch.webp"
+   }
+  ],
+  "reward": [
+   "9.000 EXP",
+   "1x Basic Void Scroll (Soulbound)",
+   "1x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "2.700 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 5,
+  "task": "Dworcs",
+  "gif": "/assets/tasks/dworcs.png",
+  "qty": 300,
+  "monsters": [
+   {
+    "name": "Dworc Fleshhunter",
+    "gif": "/assets/monsters/dworc-fleshhunter.gif"
+   },
+   {
+    "name": "Dworc Venomsniper",
+    "gif": "/assets/monsters/dworc-venomsniper.gif"
+   },
+   {
+    "name": "Dworc Voodoomaster",
+    "gif": "/assets/monsters/dworc-voodoomaster.gif"
+   }
+  ],
+  "reward": [
+   "10.000 EXP",
+   "1x Bless Scroll (Soulbound)",
+   "1x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "3.000 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 6,
+  "task": "Elves",
+  "gif": "/assets/tasks/elves.png",
+  "qty": 300,
+  "monsters": [
+   {
+    "name": "Elf",
+    "gif": "/assets/monsters/elf.gif"
+   },
+   {
+    "name": "Elf Scout",
+    "gif": "/assets/monsters/elf-scout.gif"
+   },
+   {
+    "name": "Elf Arcanist",
+    "gif": "/assets/monsters/elf-arcanist.gif"
+   },
+   {
+    "name": "Firestarter",
+    "gif": "/assets/monsters/firestarter.gif"
+   }
+  ],
+  "reward": [
+   "20.000 EXP",
+   "50.000 Gold Coins",
+   "1x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "6.000 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 7,
+  "task": "Dwarfs",
+  "gif": "/assets/tasks/dwarfs.png",
+  "qty": 350,
+  "monsters": [
+   {
+    "name": "Dwarf",
+    "gif": "/assets/monsters/dwarf.gif"
+   },
+   {
+    "name": "Dwarf Soldier",
+    "gif": "/assets/monsters/dwarf-soldier.gif"
+   },
+   {
+    "name": "Dwarf Guard",
+    "gif": "/assets/monsters/dwarf-guard.gif"
+   },
+   {
+    "name": "Dwarf Geomancer",
+    "gif": "/assets/monsters/dwarf-geomancer.gif"
+   }
+  ],
+  "reward": [
+   "25.000 EXP",
+   "1x Exercise Present (3.600 Charges) (Soulbound)",
+   "1x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "7.500 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 8,
+  "task": "Classic Minotaurs",
+  "gif": "/assets/tasks/classic-minotaurs.png",
+  "qty": 350,
+  "monsters": [
+   {
+    "name": "Minotaur",
+    "gif": "/assets/monsters/minotaur.gif"
+   },
+   {
+    "name": "Minotaur Archer",
+    "gif": "/assets/monsters/minotaur-archer.gif"
+   },
+   {
+    "name": "Minotaur Guard",
+    "gif": "/assets/monsters/minotaur-guard.gif"
+   },
+   {
+    "name": "Minotaur Mage",
+    "gif": "/assets/monsters/minotaur-mage.gif"
+   }
+  ],
+  "reward": [
+   "25.000 EXP",
+   "1x Basic Strike Scroll (Soulbound)",
+   "1x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "7.500 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 9,
+  "task": "Cyclops",
+  "gif": "/assets/tasks/cyclops.png",
+  "qty": 400,
+  "monsters": [
+   {
+    "name": "Cyclops",
+    "gif": "/assets/monsters/cyclops.gif"
+   },
+   {
+    "name": "Cyclops Smith",
+    "gif": "/assets/monsters/cyclops-smith.gif"
+   },
+   {
+    "name": "Cyclops Drone",
+    "gif": "/assets/monsters/cyclops-drone.gif"
+   }
+  ],
+  "reward": [
+   "35.000 EXP",
+   "20x Charm Points",
+   "2x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "10.500 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 10,
+  "task": "Orcs",
+  "gif": "/assets/tasks/orcs.png",
+  "qty": 400,
+  "monsters": [
+   {
+    "name": "Orc",
+    "gif": "/assets/monsters/orc.gif"
+   },
+   {
+    "name": "Orc Spearman",
+    "gif": "/assets/monsters/orc-spearman.gif"
+   },
+   {
+    "name": "Orc Warrior",
+    "gif": "/assets/monsters/orc-warrior.gif"
+   },
+   {
+    "name": "Orc Shaman",
+    "gif": "/assets/monsters/orc-shaman.webp"
+   },
+   {
+    "name": "Orc Berserker",
+    "gif": "/assets/monsters/orc-berserker.webp"
+   },
+   {
+    "name": "Orc Rider",
+    "gif": "/assets/monsters/orc-rider.gif"
+   },
+   {
+    "name": "Orc Marauder",
+    "gif": "/assets/monsters/orc-marauder.gif"
+   },
+   {
+    "name": "Orc Leader",
+    "gif": "/assets/monsters/orc-leader.webp"
+   },
+   {
+    "name": "Orc Warlord",
+    "gif": "/assets/monsters/orc-warlord.gif"
+   }
+  ],
+  "reward": [
+   "40.000 EXP",
+   "XP Boost (30 min)",
+   "2x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "12.000 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 11,
+  "task": "Tombs",
+  "gif": "/assets/tasks/tombs.png",
+  "qty": 500,
+  "monsters": [
+   {
+    "name": "Mummy",
+    "gif": "/assets/monsters/mummy.gif"
+   },
+   {
+    "name": "Ghoul",
+    "gif": "/assets/monsters/ghoul.gif"
+   },
+   {
+    "name": "Demon Skeleton",
+    "gif": "/assets/monsters/demon-skeleton.gif"
+   },
+   {
+    "name": "Crypt Shambler",
+    "gif": "/assets/monsters/crypt-shambler.gif"
+   },
+   {
+    "name": "Ghost",
+    "gif": "/assets/monsters/ghost.gif"
+   },
+   {
+    "name": "Skeleton",
+    "gif": "/assets/monsters/skeleton.gif"
+   }
+  ],
+  "reward": [
+   "50.000 EXP",
+   "1 Day VIP",
+   "2x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "15.000 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 12,
+  "task": "Banuta Surface",
+  "gif": "/assets/tasks/banuta-surface.png",
+  "qty": 500,
+  "monsters": [
+   {
+    "name": "Kongra",
+    "gif": "/assets/monsters/kongra.gif"
+   },
+   {
+    "name": "Sibang",
+    "gif": "/assets/monsters/sibang.gif"
+   },
+   {
+    "name": "Merlkin",
+    "gif": "/assets/monsters/merlkin.gif"
+   }
+  ],
+  "reward": [
+   "60.000 EXP",
+   "100.000 Gold Coins",
+   "2x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "18.000 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 13,
+  "task": "Coryms",
+  "gif": "/assets/tasks/coryms.png",
+  "qty": 600,
+  "monsters": [
+   {
+    "name": "Corym Charlatan",
+    "gif": "/assets/monsters/corym-charlatan.gif"
+   },
+   {
+    "name": "Corym Skirmisher",
+    "gif": "/assets/monsters/corym-skirmisher.gif"
+   },
+   {
+    "name": "Corym Vanguard",
+    "gif": "/assets/monsters/corym-vanguard.gif"
+   }
+  ],
+  "reward": [
+   "70.000 EXP",
+   "100.000 Gold Coins",
+   "2x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "21.000 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 14,
+  "task": "Pirates",
+  "gif": "/assets/tasks/pirates.png",
+  "qty": 600,
+  "monsters": [
+   {
+    "name": "Pirate Marauder",
+    "gif": "/assets/monsters/pirate-marauder.gif"
+   },
+   {
+    "name": "Pirate Cutthroat",
+    "gif": "/assets/monsters/pirate-cutthroat.gif"
+   },
+   {
+    "name": "Pirate Corsair",
+    "gif": "/assets/monsters/pirate-corsair.gif"
+   },
+   {
+    "name": "Pirate Buccaneer",
+    "gif": "/assets/monsters/pirate-buccaneer.gif"
+   }
+  ],
+  "reward": [
+   "80.000 EXP",
+   "1x Prey Wildcard",
+   "2x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "24.000 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 15,
+  "task": "Barbarians",
+  "gif": "/assets/tasks/barbarians.png",
+  "qty": 700,
+  "monsters": [
+   {
+    "name": "Barbarian Bloodwalker",
+    "gif": "/assets/monsters/barbarian-bloodwalker.gif"
+   },
+   {
+    "name": "Barbarian Brutetamer",
+    "gif": "/assets/monsters/barbarian-brutetamer.gif"
+   },
+   {
+    "name": "Barbarian Headsplitter",
+    "gif": "/assets/monsters/barbarian-headsplitter.gif"
+   },
+   {
+    "name": "Barbarian Skullhunter",
+    "gif": "/assets/monsters/barbarian-skullhunter.gif"
+   }
+  ],
+  "reward": [
+   "100.000 EXP",
+   "XP Boost (30 min)",
+   "2x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "30.000 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 16,
+  "task": "Scarabs",
+  "gif": "/assets/tasks/scarabs.png",
+  "qty": 700,
+  "monsters": [
+   {
+    "name": "Ancient Scarab",
+    "gif": "/assets/monsters/ancient-scarab.gif"
+   },
+   {
+    "name": "Scarab",
+    "gif": "/assets/monsters/scarab.gif"
+   }
+  ],
+  "reward": [
+   "150.000 EXP",
+   "1x Basic Vampirism Scroll (Soulbound)",
+   "2x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "45.000 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 17,
+  "task": "Mutated",
+  "gif": "/assets/tasks/mutated.png",
+  "qty": 800,
+  "monsters": [
+   {
+    "name": "Mutated Human",
+    "gif": "/assets/monsters/mutated-human.gif"
+   },
+   {
+    "name": "Mutated Rat",
+    "gif": "/assets/monsters/mutated-rat.webp"
+   },
+   {
+    "name": "Mutated Bat",
+    "gif": "/assets/monsters/mutated-bat.gif"
+   },
+   {
+    "name": "Mutated Tiger",
+    "gif": "/assets/monsters/mutated-tiger.webp"
+   }
+  ],
+  "reward": [
+   "150.000 EXP",
+   "1x Instant Reward Access",
+   "3x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "45.000 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 18,
+  "task": "Giant Spider",
+  "gif": "/assets/tasks/giant-spider.png",
+  "qty": 1000,
+  "monsters": [
+   {
+    "name": "Wailing Widow",
+    "gif": "/assets/monsters/wailing-widow.gif"
+   },
+   {
+    "name": "Brimstone Bug",
+    "gif": "/assets/monsters/brimstone-bug.gif"
+   },
+   {
+    "name": "Giant Spider",
+    "gif": "/assets/monsters/giant-spider.gif"
+   }
+  ],
+  "reward": [
+   "250.000 EXP",
+   "1x Bless Scroll (Soulbound)",
+   "3x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "75.000 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 19,
+  "task": "Quara",
+  "gif": "/assets/tasks/quara.png",
+  "qty": 1000,
+  "monsters": [
+   {
+    "name": "Quara Mantassin Scout",
+    "gif": "/assets/monsters/quara-mantassin-scout.gif"
+   },
+   {
+    "name": "Quara Constrictor Scout",
+    "gif": "/assets/monsters/quara-constrictor-scout.gif"
+   },
+   {
+    "name": "Quara Pincher Scout",
+    "gif": "/assets/monsters/quara-pincher-scout.gif"
+   },
+   {
+    "name": "Quara Predator Scout",
+    "gif": "/assets/monsters/quara-predator-scout.gif"
+   },
+   {
+    "name": "Quara Hydromancer Scout",
+    "gif": "/assets/monsters/quara-hydromancer-scout.gif"
+   }
+  ],
+  "reward": [
+   "350.000 EXP",
+   "200.000 Gold Coins",
+   "3x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "105.000 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 20,
+  "task": "Dragon & Dragon Lord",
+  "gif": "/assets/tasks/dragon-dragon-lord.png",
+  "qty": 1500,
+  "monsters": [
+   {
+    "name": "Dragon",
+    "gif": "/assets/monsters/dragon.gif"
+   },
+   {
+    "name": "Dragon Hatchling",
+    "gif": "/assets/monsters/dragon-hatchling.gif"
+   },
+   {
+    "name": "Dragon Lord",
+    "gif": "/assets/monsters/dragon-lord.gif"
+   },
+   {
+    "name": "Dragon Lord Hatchling",
+    "gif": "/assets/monsters/dragon-lord-hatchling.gif"
+   }
+  ],
+  "reward": [
+   "600.000 EXP",
+   "1x Dragon Claw",
+   "3x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "180.000 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 21,
+  "task": "Exotic Cave",
+  "gif": "/assets/tasks/exotic-cave.png",
+  "qty": 2000,
+  "monsters": [
+   {
+    "name": "Exotic Cave Spider",
+    "gif": "/assets/monsters/exotic-cave-spider.gif"
+   },
+   {
+    "name": "Exotic Bat",
+    "gif": "/assets/monsters/exotic-bat.gif"
+   }
+  ],
+  "reward": [
+   "1.000.000 EXP",
+   "1x Roulette Coin (Soulbound)",
+   "3x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "300.000 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 22,
+  "task": "Wyrm",
+  "gif": "/assets/tasks/wyrm.png",
+  "qty": 2000,
+  "monsters": [
+   {
+    "name": "Wyrm",
+    "gif": "/assets/monsters/wyrm.gif"
+   },
+   {
+    "name": "Elder Wyrm",
+    "gif": "/assets/monsters/elder-wyrm.gif"
+   }
+  ],
+  "reward": [
+   "1.500.000 EXP",
+   "2x Prey Wildcard",
+   "3x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "450.000 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 23,
+  "task": "Frost Dragon",
+  "gif": "/assets/tasks/frost-dragon.png",
+  "qty": 1500,
+  "monsters": [
+   {
+    "name": "Frost Dragon",
+    "gif": "/assets/monsters/frost-dragon.gif"
+   },
+   {
+    "name": "Frost Dragon Hatchling",
+    "gif": "/assets/monsters/frost-dragon-hatchling.gif"
+   }
+  ],
+  "reward": [
+   "2.000.000 EXP",
+   "1x Exercise Present (7.200 Charges) (Soulbound)",
+   "3x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "600.000 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 24,
+  "task": "Lizards",
+  "gif": "/assets/tasks/lizards.png",
+  "qty": 3000,
+  "monsters": [
+   {
+    "name": "Lizard High Guard",
+    "gif": "/assets/monsters/lizard-high-guard.gif"
+   },
+   {
+    "name": "Lizard Legionnaire",
+    "gif": "/assets/monsters/lizard-legionnaire.gif"
+   },
+   {
+    "name": "Lizard Dragon Priest",
+    "gif": "/assets/monsters/lizard-dragon-priest.gif"
+   },
+   {
+    "name": "Lizard Chosen",
+    "gif": "/assets/monsters/lizard-chosen.gif"
+   },
+   {
+    "name": "Lizard Magistratus",
+    "gif": "/assets/monsters/lizard-magistratus.gif"
+   },
+   {
+    "name": "Lizard Noble",
+    "gif": "/assets/monsters/lizard-noble.gif"
+   }
+  ],
+  "reward": [
+   "2.500.000 EXP",
+   "1x Zaoan Chess Box",
+   "3x Wayfarer Task Coin"
+  ],
+  "repeatableReward": [
+   "750.000 EXP"
+  ],
+  "room": "Wayfarer Room"
+ },
+ {
+  "id": 25,
+  "task": "Deepling",
+  "gif": "/assets/tasks/deepling.png",
+  "qty": 3000,
+  "monsters": [
+   {
+    "name": "Deepling Spellsinger",
+    "gif": "/assets/monsters/deepling-spellsinger.gif"
+   },
+   {
+    "name": "Deepling Scout",
+    "gif": "/assets/monsters/deepling-scout.gif"
+   },
+   {
+    "name": "Deepling Warrior",
+    "gif": "/assets/monsters/deepling-warrior.gif"
+   },
+   {
+    "name": "Deepling Guard",
+    "gif": "/assets/monsters/deepling-guard.gif"
+   },
+   {
+    "name": "Deepling Master Librarian",
+    "gif": "/assets/monsters/deepling-master-librarian.gif"
+   },
+   {
+    "name": "Deepling Tyrant",
+    "gif": "/assets/monsters/deepling-tyrant.gif"
+   }
+  ],
+  "reward": [
+   "2.000.000 EXP",
+   "1x Bounty Reroll Token",
+   "1x Trailblazer Task Coin"
+  ],
+  "repeatableReward": [
+   "600.000 EXP"
+  ],
+  "room": "Trailblazer Room"
+ },
+ {
+  "id": 26,
+  "task": "Cult & Hero",
+  "gif": "/assets/tasks/cult-hero.png",
+  "qty": 3000,
+  "monsters": [
+   {
+    "name": "Vicious Squire",
+    "gif": "/assets/monsters/vicious-squire.gif"
+   },
+   {
+    "name": "Renegade Knight",
+    "gif": "/assets/monsters/renegade-knight.gif"
+   },
+   {
+    "name": "Hero",
+    "gif": "/assets/monsters/hero.gif"
+   },
+   {
+    "name": "Vile Grandmaster",
+    "gif": "/assets/monsters/vile-grandmaster.gif"
+   },
+   {
+    "name": "Cult Believer",
+    "gif": "/assets/monsters/cult-believer.gif"
+   },
+   {
+    "name": "Cult Enforcer",
+    "gif": "/assets/monsters/cult-enforcer.gif"
+   },
+   {
+    "name": "Cult Scholar",
+    "gif": "/assets/monsters/cult-scholar.gif"
+   }
+  ],
+  "reward": [
+   "2.500.000 EXP",
+   "1x Powerful Void Scroll (Soulbound)",
+   "1x Trailblazer Task Coin"
+  ],
+  "repeatableReward": [
+   "750.000 EXP"
+  ],
+  "room": "Trailblazer Room"
+ },
+ {
+  "id": 27,
+  "task": "Were Creatures",
+  "gif": "/assets/tasks/were-creatures.png",
+  "qty": 4000,
+  "monsters": [
+   {
+    "name": "Werefox",
+    "gif": "/assets/monsters/werefox.gif"
+   },
+   {
+    "name": "Werebadger",
+    "gif": "/assets/monsters/werebadger.gif"
+   },
+   {
+    "name": "Wereboar",
+    "gif": "/assets/monsters/wereboar.gif"
+   },
+   {
+    "name": "Werebear",
+    "gif": "/assets/monsters/werebear.gif"
+   },
+   {
+    "name": "Werewolf",
+    "gif": "/assets/monsters/werewolf.gif"
+   }
+  ],
+  "reward": [
+   "3.000.000 EXP",
+   "XP Boost (60 min)",
+   "1x Trailblazer Task Coin"
+  ],
+  "repeatableReward": [
+   "900.000 EXP"
+  ],
+  "room": "Trailblazer Room"
+ },
+ {
+  "id": 28,
+  "task": "Minotaur Cult",
+  "gif": "/assets/tasks/classic-minotaurs.png",
+  "qty": 4000,
+  "monsters": [
+   {
+    "name": "Minotaur Cult Follower",
+    "gif": "/assets/monsters/minotaur-cult-follower.gif"
+   },
+   {
+    "name": "Minotaur Cult Prophet",
+    "gif": "/assets/monsters/minotaur-cult-prophet.gif"
+   },
+   {
+    "name": "Minotaur Cult Zealot",
+    "gif": "/assets/monsters/minotaur-cult-zealot.gif"
+   }
+  ],
+  "reward": [
+   "2.000.000 EXP",
+   "1x Exercise Present (10.800 Charges) (Soulbound)",
+   "1x Trailblazer Task Coin"
+  ],
+  "repeatableReward": [
+   "600.000 EXP"
+  ],
+  "room": "Trailblazer Room"
+ },
+ {
+  "id": 29,
+  "task": "Feyrist Nightmare",
+  "gif": "/assets/tasks/feyrist-nightmare.png",
+  "qty": 4000,
+  "monsters": [
+   {
+    "name": "Weakened Frazzlemaw",
+    "gif": "/assets/monsters/weakened-frazzlemaw.gif"
+   },
+   {
+    "name": "Enfeebled Silencer",
+    "gif": "/assets/monsters/enfeebled-silencer.gif"
+   }
+  ],
+  "reward": [
+   "2.000.000 EXP",
+   "4x Prey Wildcard",
+   "1x Trailblazer Task Coin"
+  ],
+  "repeatableReward": [
+   "600.000 EXP"
+  ],
+  "room": "Trailblazer Room"
+ },
+ {
+  "id": 30,
+  "task": "Glooth",
+  "gif": "/assets/tasks/glooth.png",
+  "qty": 5000,
+  "monsters": [
+   {
+    "name": "Glooth Bandit",
+    "gif": "/assets/monsters/glooth-bandit.gif"
+   },
+   {
+    "name": "Glooth Brigand",
+    "gif": "/assets/monsters/glooth-brigand.gif"
+   }
+  ],
+  "reward": [
+   "3.500.000 EXP",
+   "30x Silver Token",
+   "1x Trailblazer Task Coin"
+  ],
+  "repeatableReward": [
+   "1.050.000 EXP"
+  ],
+  "room": "Trailblazer Room"
+ },
+ {
+  "id": 31,
+  "task": "Pirat",
+  "gif": "/assets/tasks/pirat.png",
+  "qty": 5000,
+  "monsters": [
+   {
+    "name": "Pirat Bombardier",
+    "gif": "/assets/monsters/pirat-bombardier.gif"
+   },
+   {
+    "name": "Pirat Cutthroat",
+    "gif": "/assets/monsters/pirat-cutthroat.gif"
+   },
+   {
+    "name": "Pirat Mate",
+    "gif": "/assets/monsters/pirat-mate.gif"
+   },
+   {
+    "name": "Pirat Scoundrel",
+    "gif": "/assets/monsters/pirat-scoundrel.gif"
+   }
+  ],
+  "reward": [
+   "3.500.000 EXP",
+   "700.000 Gold Coins",
+   "2x Trailblazer Task Coin"
+  ],
+  "repeatableReward": [
+   "1.050.000 EXP"
+  ],
+  "room": "Trailblazer Room"
+ },
+ {
+  "id": 32,
+  "task": "Nightmare",
+  "gif": "/assets/tasks/nightmare.png",
+  "qty": 3000,
+  "monsters": [
+   {
+    "name": "Nightmare",
+    "gif": "/assets/monsters/nightmare.gif"
+   },
+   {
+    "name": "Nightmare Scion",
+    "gif": "/assets/monsters/nightmare-scion.gif"
+   },
+   {
+    "name": "Undead Gladiator",
+    "gif": "/assets/monsters/undead-gladiator.webp"
+   }
+  ],
+  "reward": [
+   "2.500.000 EXP",
+   "XP Boost (60 min)",
+   "2x Trailblazer Task Coin"
+  ],
+  "repeatableReward": [
+   "750.000 EXP"
+  ],
+  "room": "Trailblazer Room"
+ },
+ {
+  "id": 33,
+  "task": "Werehyaena",
+  "gif": "/assets/tasks/werehyaena.png",
+  "qty": 7000,
+  "monsters": [
+   {
+    "name": "Werehyaena",
+    "gif": "/assets/monsters/werehyaena.gif"
+   },
+   {
+    "name": "Werehyaena Shaman",
+    "gif": "/assets/monsters/werehyaena-shaman.gif"
+   }
+  ],
+  "reward": [
+   "4.000.000 EXP",
+   "1x Mystic Bag (Soulbound)",
+   "2x Trailblazer Task Coin"
+  ],
+  "repeatableReward": [
+   "1.200.000 EXP"
+  ],
+  "room": "Trailblazer Room"
+ },
+ {
+  "id": 34,
+  "task": "Book World - Chapter I & II",
+  "gif": "/assets/tasks/book-world-chapter-i-ii.png",
+  "qty": 5000,
+  "monsters": [
+   {
+    "name": "Bramble Wyrmling",
+    "gif": "/assets/monsters/bramble-wyrmling.gif"
+   },
+   {
+    "name": "Hawk Hopper",
+    "gif": "/assets/monsters/hawk-hopper.webp"
+   },
+   {
+    "name": "Shell Drake",
+    "gif": "/assets/monsters/shell-drake.webp"
+   },
+   {
+    "name": "Cinder Wyrmling",
+    "gif": "/assets/monsters/cinder-wyrmling.webp"
+   }
+  ],
+  "reward": [
+   "4.500.000 EXP",
+   "30x Charm Points",
+   "2x Trailblazer Task Coin"
+  ],
+  "repeatableReward": [
+   "1.350.000 EXP"
+  ],
+  "room": "Trailblazer Room"
+ },
+ {
+  "id": 35,
+  "task": "Rattica",
+  "gif": "/assets/monsters/giant-rat.gif",
+  "qty": 6000,
+  "monsters": [
+   {
+    "name": "Giant Rat",
+    "gif": "/assets/monsters/giant-rat.gif"
+   },
+   {
+    "name": "Hoarder Rat",
+    "gif": "/assets/monsters/hoarder-rat.gif"
+   },
+   {
+    "name": "Greedcarrier Rat",
+    "gif": "/assets/monsters/greedcarrier-rat.gif"
+   }
+  ],
+  "reward": [
+   "5.000.000 EXP",
+   "2 Days VIP",
+   "2x Trailblazer Task Coin"
+  ],
+  "repeatableReward": [
+   "1.500.000 EXP"
+  ],
+  "room": "Trailblazer Room"
+ },
+ {
+  "id": 36,
+  "task": "Oramond",
+  "gif": "/assets/tasks/oramond.png",
+  "qty": 6000,
+  "monsters": [
+   {
+    "name": "Minotaur Hunter",
+    "gif": "/assets/monsters/minotaur-hunter.gif"
+   },
+   {
+    "name": "Mooh'Tah Warrior",
+    "gif": "/assets/monsters/mooh-tah-warrior.gif"
+   },
+   {
+    "name": "Worm Priestess",
+    "gif": "/assets/monsters/worm-priestess.gif"
+   },
+   {
+    "name": "Minotaur Amazon",
+    "gif": "/assets/monsters/minotaur-amazon.gif"
+   },
+   {
+    "name": "Execowtioner",
+    "gif": "/assets/monsters/execowtioner.gif"
+   },
+   {
+    "name": "Moohtant",
+    "gif": "/assets/monsters/moohtant.gif"
+   }
+  ],
+  "reward": [
+   "3.000.000 EXP",
+   "5x Prey Wildcard",
+   "3x Trailblazer Task Coin"
+  ],
+  "repeatableReward": [
+   "900.000 EXP"
+  ],
+  "room": "Trailblazer Room"
+ },
+ {
+  "id": 37,
+  "task": "Banuta Deeper",
+  "gif": "/assets/tasks/banuta-deeper.png",
+  "qty": 8000,
+  "monsters": [
+   {
+    "name": "Medusa",
+    "gif": "/assets/monsters/medusa.gif"
+   },
+   {
+    "name": "Serpent Spawn",
+    "gif": "/assets/monsters/serpent-spawn.gif"
+   },
+   {
+    "name": "Hydra",
+    "gif": "/assets/monsters/hydra.gif"
+   },
+   {
+    "name": "Eternal Guardian",
+    "gif": "/assets/monsters/eternal-guardian.gif"
+   }
+  ],
+  "reward": [
+   "6.000.000 EXP",
+   "1x Common Mount Box",
+   "3x Trailblazer Task Coin"
+  ],
+  "repeatableReward": [
+   "1.800.000 EXP"
+  ],
+  "room": "Trailblazer Room"
+ },
+ {
+  "id": 38,
+  "task": "Draken",
+  "gif": "/assets/tasks/draken.png",
+  "qty": 8000,
+  "monsters": [
+   {
+    "name": "Draken Warmaster",
+    "gif": "/assets/monsters/draken-warmaster.gif"
+   },
+   {
+    "name": "Draken Spellweaver",
+    "gif": "/assets/monsters/draken-spellweaver.gif"
+   },
+   {
+    "name": "Draken Abomination",
+    "gif": "/assets/monsters/draken-abomination.gif"
+   },
+   {
+    "name": "Draken Elite",
+    "gif": "/assets/monsters/draken-elite.gif"
+   }
+  ],
+  "reward": [
+   "7.000.000 EXP",
+   "1.000.000 Gold Coins",
+   "3x Trailblazer Task Coin"
+  ],
+  "repeatableReward": [
+   "2.100.000 EXP"
+  ],
+  "room": "Trailblazer Room"
+ },
+ {
+  "id": 39,
+  "task": "The Hive",
+  "gif": "/assets/tasks/the-hive.png",
+  "qty": 9000,
+  "monsters": [
+   {
+    "name": "Waspoid",
+    "gif": "/assets/monsters/waspoid.gif"
+   },
+   {
+    "name": "Crawler",
+    "gif": "/assets/monsters/crawler.gif"
+   },
+   {
+    "name": "Spitter",
+    "gif": "/assets/monsters/spitter.gif"
+   },
+   {
+    "name": "Kollos",
+    "gif": "/assets/monsters/kollos.gif"
+   },
+   {
+    "name": "Spidris",
+    "gif": "/assets/monsters/spidris.gif"
+   },
+   {
+    "name": "Spidris Elite",
+    "gif": "/assets/monsters/spidris-elite.gif"
+   },
+   {
+    "name": "Hive Overseer",
+    "gif": "/assets/monsters/hive-overseer.gif"
+   }
+  ],
+  "reward": [
+   "8.000.000 EXP",
+   "1x Stamina Extension (Soulbound)",
+   "3x Trailblazer Task Coin"
+  ],
+  "repeatableReward": [
+   "2.400.000 EXP"
+  ],
+  "room": "Trailblazer Room"
+ },
+ {
+  "id": 40,
+  "task": "Carnivor",
+  "gif": "/assets/tasks/carnivor.png",
+  "qty": 10000,
+  "monsters": [
+   {
+    "name": "Lumbering Carnivor",
+    "gif": "/assets/monsters/lumbering-carnivor.gif"
+   },
+   {
+    "name": "Spiky Carnivor",
+    "gif": "/assets/monsters/spiky-carnivor.gif"
+   },
+   {
+    "name": "Menacing Carnivor",
+    "gif": "/assets/monsters/menacing-carnivor.gif"
+   }
+  ],
+  "reward": [
+   "8.000.000 EXP",
+   "2 Days VIP",
+   "3x Trailblazer Task Coin"
+  ],
+  "repeatableReward": [
+   "2.400.000 EXP"
+  ],
+  "room": "Trailblazer Room"
+ },
+ {
+  "id": 41,
+  "task": "Iksupan",
+  "gif": "/assets/tasks/iksupan.png",
+  "qty": 7000,
+  "monsters": [
+   {
+    "name": "Iks Yapunac",
+    "gif": "/assets/monsters/iks-yapunac.gif"
+   },
+   {
+    "name": "Mitmah Scout",
+    "gif": "/assets/monsters/mitmah-scout.gif"
+   },
+   {
+    "name": "Mitmah Seer",
+    "gif": "/assets/monsters/mitmah-seer.gif"
+   }
+  ],
+  "reward": [
+   "7.000.000 EXP",
+   "1x Music Box (Soulbound)",
+   "1x Veteran Task Coin"
+  ],
+  "repeatableReward": [
+   "2.100.000 EXP"
+  ],
+  "room": "Veteran Room"
+ },
+ {
+  "id": 42,
+  "task": "Grim Reaper",
+  "gif": "/assets/tasks/grim-reaper.png",
+  "qty": 4000,
+  "monsters": [
+   {
+    "name": "Spectre",
+    "gif": "/assets/monsters/spectre.webp"
+   },
+   {
+    "name": "Grim Reaper",
+    "gif": "/assets/monsters/grim-reaper.gif"
+   },
+   {
+    "name": "Demon",
+    "gif": "/assets/monsters/demon.gif"
+   }
+  ],
+  "reward": [
+   "9.000.000 EXP",
+   "2x Bless Scroll (Soulbound)",
+   "1x Veteran Task Coin"
+  ],
+  "repeatableReward": [
+   "2.700.000 EXP"
+  ],
+  "room": "Veteran Room"
+ },
+ {
+  "id": 43,
+  "task": "Candia",
+  "gif": "/assets/tasks/candia.png",
+  "qty": 8000,
+  "monsters": [
+   {
+    "name": "Candy Horror",
+    "gif": "/assets/monsters/candy-horror.gif"
+   },
+   {
+    "name": "Nibblemaw",
+    "gif": "/assets/monsters/nibblemaw.gif"
+   },
+   {
+    "name": "Honey Elemental",
+    "gif": "/assets/monsters/honey-elemental.gif"
+   },
+   {
+    "name": "Angry Sugar Fairy",
+    "gif": "/assets/monsters/angry-sugar-fairy.gif"
+   },
+   {
+    "name": "Candy Floss Elemental",
+    "gif": "/assets/monsters/candy-floss-elemental.gif"
+   },
+   {
+    "name": "Goggle Cake",
+    "gif": "/assets/monsters/goggle-cake.gif"
+   }
+  ],
+  "reward": [
+   "7.000.000 EXP",
+   "3.000.000 Gold Coins",
+   "1x Veteran Task Coin"
+  ],
+  "repeatableReward": [
+   "2.100.000 EXP"
+  ],
+  "room": "Veteran Room"
+ },
+ {
+  "id": 44,
+  "task": "Greed Dimension",
+  "gif": "/assets/monsters/greed-elemental.webp",
+  "qty": 9000,
+  "monsters": [
+   {
+    "name": "Greed Elemental",
+    "gif": "/assets/monsters/greed-elemental.webp"
+   },
+   {
+    "name": "Greedweaver",
+    "gif": "/assets/monsters/greedweaver.webp"
+   },
+   {
+    "name": "Greater Greed",
+    "gif": "/assets/monsters/greater-greed.webp"
+   }
+  ],
+  "reward": [
+   "10.000.000 EXP",
+   "1x Wealth Duplex (Soulbound)",
+   "1x Veteran Task Coin"
+  ],
+  "repeatableReward": [
+   "3.000.000 EXP"
+  ],
+  "room": "Veteran Room"
+ },
+ {
+  "id": 45,
+  "task": "Asura",
+  "gif": "/assets/tasks/asura.png",
+  "qty": 12000,
+  "monsters": [
+   {
+    "name": "Dawnfire Asura",
+    "gif": "/assets/monsters/dawnfire-asura.gif"
+   },
+   {
+    "name": "Midnight Asura",
+    "gif": "/assets/monsters/midnight-asura.gif"
+   },
+   {
+    "name": "Frost Flower Asura",
+    "gif": "/assets/monsters/frost-flower-asura.gif"
+   }
+  ],
+  "reward": [
+   "10.000.000 EXP",
+   "1x Exercise Present (21.600 Charges) (Soulbound)",
+   "1x Veteran Task Coin"
+  ],
+  "repeatableReward": [
+   "3.000.000 EXP"
+  ],
+  "room": "Veteran Room"
+ },
+ {
+  "id": 46,
+  "task": "Book World - Chapter III & IV",
+  "gif": "/assets/tasks/book-world-chapter-iii-iv.png",
+  "qty": 12000,
+  "monsters": [
+   {
+    "name": "Crusader",
+    "gif": "/assets/monsters/crusader.gif"
+   },
+   {
+    "name": "Headwalker",
+    "gif": "/assets/monsters/headwalker.webp"
+   },
+   {
+    "name": "Bluebeak",
+    "gif": "/assets/monsters/bluebeak.gif"
+   },
+   {
+    "name": "Lion Hydra",
+    "gif": "/assets/monsters/lion-hydra.webp"
+   }
+  ],
+  "reward": [
+   "9.000.000 EXP",
+   "1x Bestiary Betterment (Soulbound)",
+   "1x Veteran Task Coin"
+  ],
+  "repeatableReward": [
+   "2.700.000 EXP"
+  ],
+  "room": "Veteran Room"
+ },
+ {
+  "id": 47,
+  "task": "Lycanthrope",
+  "gif": "/assets/tasks/lycanthrope.png",
+  "qty": 13000,
+  "monsters": [
+   {
+    "name": "Werelion",
+    "gif": "/assets/monsters/werelion.gif"
+   },
+   {
+    "name": "Werelioness",
+    "gif": "/assets/monsters/werelioness.gif"
+   }
+  ],
+  "reward": [
+   "8.000.000 EXP",
+   "3x Mystic Bag (Soulbound)",
+   "1x Veteran Task Coin"
+  ],
+  "repeatableReward": [
+   "2.400.000 EXP"
+  ],
+  "room": "Veteran Room"
+ },
+ {
+  "id": 48,
+  "task": "The Void",
+  "gif": "/assets/tasks/the-void.png",
+  "qty": 13000,
+  "monsters": [
+   {
+    "name": "Breach Brood",
+    "gif": "/assets/monsters/breach-brood.gif"
+   },
+   {
+    "name": "Dread Intruder",
+    "gif": "/assets/monsters/dread-intruder.gif"
+   },
+   {
+    "name": "Sparkion",
+    "gif": "/assets/monsters/sparkion.gif"
+   },
+   {
+    "name": "Reality Reaver",
+    "gif": "/assets/monsters/reality-reaver.gif"
+   }
+  ],
+  "reward": [
+   "11.000.000 EXP",
+   "2x Exalted Core",
+   "2x Veteran Task Coin"
+  ],
+  "repeatableReward": [
+   "3.300.000 EXP"
+  ],
+  "room": "Veteran Room"
+ },
+ {
+  "id": 49,
+  "task": "Warzone 1, 2 and 3",
+  "gif": "/assets/tasks/warzone-1-2-and-3.png",
+  "qty": 15000,
+  "monsters": [
+   {
+    "name": "Hideous Fungus",
+    "gif": "/assets/monsters/hideous-fungus.gif"
+   },
+   {
+    "name": "Humongous Fungus",
+    "gif": "/assets/monsters/humongous-fungus.gif"
+   },
+   {
+    "name": "Armadile",
+    "gif": "/assets/monsters/armadile.webp"
+   },
+   {
+    "name": "Stone Devourer",
+    "gif": "/assets/monsters/stone-devourer.gif"
+   },
+   {
+    "name": "Weeper",
+    "gif": "/assets/monsters/weeper.gif"
+   },
+   {
+    "name": "Magma Crawler",
+    "gif": "/assets/monsters/magma-crawler.gif"
+   },
+   {
+    "name": "Lost Berserker",
+    "gif": "/assets/monsters/lost-berserker.gif"
+   },
+   {
+    "name": "Lava Golem",
+    "gif": "/assets/monsters/lava-golem.gif"
+   },
+   {
+    "name": "Cliff Strider",
+    "gif": "/assets/monsters/cliff-strider.gif"
+   },
+   {
+    "name": "Ironblight",
+    "gif": "/assets/monsters/ironblight.gif"
+   },
+   {
+    "name": "Orewalker",
+    "gif": "/assets/monsters/orewalker.gif"
+   }
+  ],
+  "reward": [
+   "15.000.000 EXP",
+   "100x Major Crystalline Token",
+   "2x Veteran Task Coin"
+  ],
+  "repeatableReward": [
+   "4.500.000 EXP"
+  ],
+  "room": "Veteran Room"
+ },
+ {
+  "id": 50,
+  "task": "Kilmaresh Ogres",
+  "gif": "/assets/tasks/kilmaresh-ogres.png",
+  "qty": 15000,
+  "monsters": [
+   {
+    "name": "Ogre Rowdy",
+    "gif": "/assets/monsters/ogre-rowdy.gif"
+   },
+   {
+    "name": "Ogre Ruffian",
+    "gif": "/assets/monsters/ogre-ruffian.gif"
+   },
+   {
+    "name": "Ogre Sage",
+    "gif": "/assets/monsters/ogre-sage.gif"
+   }
+  ],
+  "reward": [
+   "17.100.000 EXP",
+   "3.500.000 Gold Coins",
+   "2x Veteran Task Coin"
+  ],
+  "repeatableReward": [
+   "5.130.000 EXP"
+  ],
+  "room": "Veteran Room"
+ },
+ {
+  "id": 51,
+  "task": "MOTA",
+  "gif": "/assets/tasks/mota.png",
+  "qty": 10000,
+  "monsters": [
+   {
+    "name": "Fury",
+    "gif": "/assets/monsters/fury.gif"
+   },
+   {
+    "name": "Floating Savant",
+    "gif": "/assets/monsters/floating-savant.gif"
+   },
+   {
+    "name": "Demon",
+    "gif": "/assets/monsters/demon.gif"
+   }
+  ],
+  "reward": [
+   "18.000.000 EXP",
+   "2x Mini Obelisk (Soulbound)",
+   "2x Veteran Task Coin"
+  ],
+  "repeatableReward": [
+   "5.400.000 EXP"
+  ],
+  "room": "Veteran Room"
+ },
+ {
+  "id": 52,
+  "task": "Buried Cathedral",
+  "gif": "/assets/tasks/buried-cathedral.png",
+  "qty": 17000,
+  "monsters": [
+   {
+    "name": "Gazer Spectre",
+    "gif": "/assets/monsters/gazer-spectre.gif"
+   },
+   {
+    "name": "Burster Spectre",
+    "gif": "/assets/monsters/burster-spectre.gif"
+   },
+   {
+    "name": "Ripper Spectre",
+    "gif": "/assets/monsters/ripper-spectre.gif"
+   },
+   {
+    "name": "Arachnophobica",
+    "gif": "/assets/monsters/arachnophobica.webp"
+   }
+  ],
+  "reward": [
+   "19.000.000 EXP",
+   "10x Prey Wildcard",
+   "2x Veteran Task Coin"
+  ],
+  "repeatableReward": [
+   "5.700.000 EXP"
+  ],
+  "room": "Veteran Room"
+ },
+ {
+  "id": 53,
+  "task": "Summer Court",
+  "gif": "/assets/tasks/summer-court.png",
+  "qty": 17000,
+  "monsters": [
+   {
+    "name": "Crazed Summer Rearguard",
+    "gif": "/assets/monsters/crazed-summer-rearguard.gif"
+   },
+   {
+    "name": "Crazed Summer Vanguard",
+    "gif": "/assets/monsters/crazed-summer-vanguard.gif"
+   },
+   {
+    "name": "Insane Siren",
+    "gif": "/assets/monsters/insane-siren.gif"
+   },
+   {
+    "name": "Thanatursus",
+    "gif": "/assets/monsters/thanatursus.gif"
+   },
+   {
+    "name": "Arachnophobica",
+    "gif": "/assets/monsters/arachnophobica.webp"
+   }
+  ],
+  "reward": [
+   "20.000.000 EXP",
+   "1x Fire Amplification (Soulbound)",
+   "1x Fire Resilience (Soulbound)",
+   "2x Veteran Task Coin"
+  ],
+  "repeatableReward": [
+   "6.000.000 EXP"
+  ],
+  "room": "Veteran Room"
+ },
+ {
+  "id": 54,
+  "task": "Great Pearl",
+  "gif": "/assets/tasks/great-pearl.png",
+  "qty": 17000,
+  "monsters": [
+   {
+    "name": "Foam Stalker",
+    "gif": "/assets/monsters/foam-stalker.gif"
+   },
+   {
+    "name": "Two-headed Turtle",
+    "gif": "/assets/monsters/two-headed-turtle.gif"
+   }
+  ],
+  "reward": [
+   "22.000.000 EXP",
+   "50x Charm Points",
+   "2x Veteran Task Coin"
+  ],
+  "repeatableReward": [
+   "6.600.000 EXP"
+  ],
+  "room": "Veteran Room"
+ },
+ {
+  "id": 55,
+  "task": "Winter Court",
+  "gif": "/assets/tasks/winter-court.png",
+  "qty": 17000,
+  "monsters": [
+   {
+    "name": "Crazed Winter Rearguard",
+    "gif": "/assets/monsters/crazed-winter-rearguard.gif"
+   },
+   {
+    "name": "Crazed Winter Vanguard",
+    "gif": "/assets/monsters/crazed-winter-vanguard.gif"
+   },
+   {
+    "name": "Soul-broken Harbinger",
+    "gif": "/assets/monsters/soul-broken-harbinger.gif"
+   },
+   {
+    "name": "Thanatursus",
+    "gif": "/assets/monsters/thanatursus.gif"
+   },
+   {
+    "name": "Arachnophobica",
+    "gif": "/assets/monsters/arachnophobica.webp"
+   }
+  ],
+  "reward": [
+   "24.000.000 EXP",
+   "1x Ice Amplification (Soulbound)",
+   "1x Ice Resilience (Soulbound)",
+   "3x Veteran Task Coin"
+  ],
+  "repeatableReward": [
+   "7.200.000 EXP"
+  ],
+  "room": "Veteran Room"
+ },
+ {
+  "id": 56,
+  "task": "Werecrocodile",
+  "gif": "/assets/tasks/werecrocodile.png",
+  "qty": 18000,
+  "monsters": [
+   {
+    "name": "Werecrocodile",
+    "gif": "/assets/monsters/werecrocodile.gif"
+   },
+   {
+    "name": "Feral Werecrocodile",
+    "gif": "/assets/monsters/feral-werecrocodile.gif"
+   },
+   {
+    "name": "Werepanther",
+    "gif": "/assets/monsters/werepanther.gif"
+   }
+  ],
+  "reward": [
+   "25.000.000 EXP",
+   "3x Roulette Coin (Soulbound)",
+   "3x Veteran Task Coin"
+  ],
+  "repeatableReward": [
+   "7.500.000 EXP"
+  ],
+  "room": "Veteran Room"
+ },
+ {
+  "id": 57,
+  "task": "Weretiger",
+  "gif": "/assets/tasks/weretiger.png",
+  "qty": 18000,
+  "monsters": [
+   {
+    "name": "Weretiger",
+    "gif": "/assets/monsters/weretiger.gif"
+   },
+   {
+    "name": "White Weretiger",
+    "gif": "/assets/monsters/white-weretiger.gif"
+   },
+   {
+    "name": "Cunning Werepanther",
+    "gif": "/assets/monsters/cunning-werepanther.gif"
+   }
+  ],
+  "reward": [
+   "27.000.000 EXP",
+   "4.000.000 Gold Coins",
+   "3x Veteran Task Coin"
+  ],
+  "repeatableReward": [
+   "8.100.000 EXP"
+  ],
+  "room": "Veteran Room"
+ },
+ {
+  "id": 58,
+  "task": "Deathling",
+  "gif": "/assets/tasks/deathling.png",
+  "qty": 18000,
+  "monsters": [
+   {
+    "name": "Deathling Scout",
+    "gif": "/assets/monsters/deathling-scout.gif"
+   },
+   {
+    "name": "Deathling Spellsinger",
+    "gif": "/assets/monsters/deathling-spellsinger.gif"
+   }
+  ],
+  "reward": [
+   "30.000.000 EXP",
+   "1x Boosted Exercise Present (21.600 Charges) (Soulbound)",
+   "3x Veteran Task Coin"
+  ],
+  "repeatableReward": [
+   "9.000.000 EXP"
+  ],
+  "room": "Veteran Room"
+ },
+ {
+  "id": 59,
+  "task": "Roshamuul",
+  "gif": "/assets/tasks/feyrist-nightmare.png",
+  "qty": 20000,
+  "monsters": [
+   {
+    "name": "Frazzlemaw",
+    "gif": "/assets/monsters/frazzlemaw.gif"
+   },
+   {
+    "name": "Guzzlemaw",
+    "gif": "/assets/monsters/guzzlemaw.gif"
+   },
+   {
+    "name": "Silencer",
+    "gif": "/assets/monsters/silencer.gif"
+   },
+   {
+    "name": "Choking Fear",
+    "gif": "/assets/monsters/choking-fear.gif"
+   },
+   {
+    "name": "Retching Horror",
+    "gif": "/assets/monsters/retching-horror.gif"
+   }
+  ],
+  "reward": [
+   "32.000.000 EXP",
+   "350x Cluster of Solace",
+   "3x Veteran Task Coin"
+  ],
+  "repeatableReward": [
+   "9.600.000 EXP"
+  ],
+  "room": "Veteran Room"
+ },
+ {
+  "id": 60,
+  "task": "Moon Goddess",
+  "gif": "/assets/tasks/moon-goddess.png",
+  "qty": 20000,
+  "monsters": [
+   {
+    "name": "Makara",
+    "gif": "/assets/monsters/makara.gif"
+   },
+   {
+    "name": "Naga Archer",
+    "gif": "/assets/monsters/naga-archer.gif"
+   },
+   {
+    "name": "Naga Warrior",
+    "gif": "/assets/monsters/naga-warrior.gif"
+   }
+  ],
+  "reward": [
+   "30.000.000 EXP",
+   "4 Days VIP",
+   "3x Veteran Task Coin"
+  ],
+  "repeatableReward": [
+   "9.000.000 EXP"
+  ],
+  "room": "Veteran Room"
+ },
+ {
+  "id": 61,
+  "task": "Forest of Life",
+  "gif": "/assets/tasks/forest-of-life.png",
+  "qty": 18000,
+  "monsters": [
+   {
+    "name": "Dark Carnisylvan",
+    "gif": "/assets/monsters/dark-carnisylvan.gif"
+   },
+   {
+    "name": "Hulking Carnisylvan",
+    "gif": "/assets/monsters/hulking-carnisylvan.gif"
+   },
+   {
+    "name": "Poisonous Carnisylvan",
+    "gif": "/assets/monsters/poisonous-carnisylvan.gif"
+   }
+  ],
+  "reward": [
+   "20.000.000 EXP",
+   "3x Mystic Bag (Soulbound)",
+   "1x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "6.000.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 62,
+  "task": "Sphinx / Crypt Warden",
+  "gif": "/assets/tasks/sphinx-crypt-warden.png",
+  "qty": 20000,
+  "monsters": [
+   {
+    "name": "Sphinx",
+    "gif": "/assets/monsters/sphinx.gif"
+   },
+   {
+    "name": "Crypt Warden",
+    "gif": "/assets/monsters/crypt-warden.gif"
+   }
+  ],
+  "reward": [
+   "30.000.000 EXP",
+   "1x Stone of Ascension (Soulbound)",
+   "1x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "9.000.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 63,
+  "task": "Warzone 4, 5 and 6",
+  "gif": "/assets/tasks/warzone-4-5-and-6.png",
+  "qty": 22000,
+  "monsters": [
+   {
+    "name": "Chasm Spawn",
+    "gif": "/assets/monsters/chasm-spawn.gif"
+   },
+   {
+    "name": "Drillworm",
+    "gif": "/assets/monsters/drillworm.gif"
+   },
+   {
+    "name": "Cave Devourer",
+    "gif": "/assets/monsters/cave-devourer.gif"
+   },
+   {
+    "name": "Tunnel Tyrant",
+    "gif": "/assets/monsters/tunnel-tyrant.gif"
+   },
+   {
+    "name": "Deepworm",
+    "gif": "/assets/monsters/deepworm.gif"
+   },
+   {
+    "name": "Diremaw",
+    "gif": "/assets/monsters/diremaw.gif"
+   }
+  ],
+  "reward": [
+   "20.000.000 EXP",
+   "200x Major Crystalline Token",
+   "1x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "6.000.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 64,
+  "task": "Catacombs",
+  "gif": "/assets/tasks/catacombs.png",
+  "qty": 22000,
+  "monsters": [
+   {
+    "name": "Demon",
+    "gif": "/assets/monsters/demon.gif"
+   },
+   {
+    "name": "Dark Torturer",
+    "gif": "/assets/monsters/dark-torturer.gif"
+   },
+   {
+    "name": "Hellhound",
+    "gif": "/assets/monsters/hellhound.gif"
+   },
+   {
+    "name": "Juggernaut",
+    "gif": "/assets/monsters/juggernaut.gif"
+   },
+   {
+    "name": "Destroyer",
+    "gif": "/assets/monsters/destroyer.gif"
+   },
+   {
+    "name": "Grim Reaper",
+    "gif": "/assets/monsters/grim-reaper.gif"
+   },
+   {
+    "name": "Hellspawn",
+    "gif": "/assets/monsters/hellspawn.gif"
+   }
+  ],
+  "reward": [
+   "30.000.000 EXP",
+   "3x Bounty Reroll Token",
+   "1x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "9.000.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 65,
+  "task": "Kilmaresh Deeper",
+  "gif": "/assets/tasks/kilmaresh-deeper.png",
+  "qty": 23000,
+  "monsters": [
+   {
+    "name": "Burning Gladiator",
+    "gif": "/assets/monsters/burning-gladiator.gif"
+   },
+   {
+    "name": "Black Sphinx Acolyte",
+    "gif": "/assets/monsters/black-sphinx-acolyte.gif"
+   },
+   {
+    "name": "Priestess of the Wild Sun",
+    "gif": "/assets/monsters/priestess-of-the-wild-sun.gif"
+   }
+  ],
+  "reward": [
+   "35.000.000 EXP",
+   "1x Stamina Extension (Soulbound)",
+   "1x Strike Enhancement (Soulbound)",
+   "1x Wealth Duplex (Soulbound)",
+   "1x Bestiary Betterment (Soulbound)",
+   "1x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "10.500.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 66,
+  "task": "Deep Desert",
+  "gif": "/assets/tasks/deep-desert.png",
+  "qty": 23000,
+  "monsters": [
+   {
+    "name": "Skeleton Elite Warrior",
+    "gif": "/assets/monsters/skeleton-elite-warrior.gif"
+   },
+   {
+    "name": "Undead Elite Gladiator",
+    "gif": "/assets/monsters/undead-elite-gladiator.gif"
+   }
+  ],
+  "reward": [
+   "28.000.000 EXP",
+   "6.000.000 Gold Coins",
+   "1x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "8.400.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 67,
+  "task": "Issavi / Goanna",
+  "gif": "/assets/tasks/issavi-goanna.png",
+  "qty": 24000,
+  "monsters": [
+   {
+    "name": "Feral Sphinx",
+    "gif": "/assets/monsters/feral-sphinx.gif"
+   },
+   {
+    "name": "Manticore",
+    "gif": "/assets/monsters/manticore.gif"
+   },
+   {
+    "name": "Lamassu",
+    "gif": "/assets/monsters/lamassu.gif"
+   },
+   {
+    "name": "Young Goanna",
+    "gif": "/assets/monsters/young-goanna.gif"
+   },
+   {
+    "name": "Adult Goanna",
+    "gif": "/assets/monsters/adult-goanna.gif"
+   }
+  ],
+  "reward": [
+   "37.000.000 EXP",
+   "15x Prey Wildcard",
+   "1x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "11.100.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 68,
+  "task": "Asura Citadel",
+  "gif": "/assets/tasks/asura-citadel.png",
+  "qty": 24000,
+  "monsters": [
+   {
+    "name": "Iceplume Strider",
+    "gif": "/assets/monsters/iceplume-strider.gif"
+   },
+   {
+    "name": "Silverfrost Sentinel",
+    "gif": "/assets/monsters/silverfrost-sentinel.gif"
+   },
+   {
+    "name": "Winged Jaracal",
+    "gif": "/assets/monsters/winged-jaracal.gif"
+   },
+   {
+    "name": "True Midnight Asura",
+    "gif": "/assets/monsters/true-midnight-asura.gif"
+   },
+   {
+    "name": "True Frost Flower Asura",
+    "gif": "/assets/monsters/true-frost-flower-asura.gif"
+   },
+   {
+    "name": "True Feverbloom Asura",
+    "gif": "/assets/monsters/true-feverbloom-asura.gif"
+   }
+  ],
+  "reward": [
+   "40.000.000 EXP",
+   "3x Mini Obelisk (Soulbound)",
+   "1x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "12.000.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 69,
+  "task": "Prison",
+  "gif": "/assets/tasks/prison.png",
+  "qty": 25000,
+  "monsters": [
+   {
+    "name": "Demon Outcast",
+    "gif": "/assets/monsters/demon-outcast.gif"
+   },
+   {
+    "name": "Blightwalker",
+    "gif": "/assets/monsters/blightwalker.gif"
+   },
+   {
+    "name": "Plaguesmith",
+    "gif": "/assets/monsters/plaguesmith.gif"
+   },
+   {
+    "name": "Dark Torturer",
+    "gif": "/assets/monsters/dark-torturer.gif"
+   },
+   {
+    "name": "Hellhound",
+    "gif": "/assets/monsters/hellhound.gif"
+   },
+   {
+    "name": "Juggernaut",
+    "gif": "/assets/monsters/juggernaut.gif"
+   }
+  ],
+  "reward": [
+   "35.000.000 EXP",
+   "7.000.000 Gold Coins",
+   "1x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "10.500.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 70,
+  "task": "Falcon Bastion",
+  "gif": "/assets/tasks/falcon-bastion.png",
+  "qty": 25000,
+  "monsters": [
+   {
+    "name": "Falcon Knight",
+    "gif": "/assets/monsters/falcon-knight.gif"
+   },
+   {
+    "name": "Falcon Paladin",
+    "gif": "/assets/monsters/falcon-paladin.gif"
+   }
+  ],
+  "reward": [
+   "37.000.000 EXP",
+   "1x Oberon Chest",
+   "1x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "11.100.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 71,
+  "task": "Cobra Bastion",
+  "gif": "/assets/tasks/cobra-bastion.png",
+  "qty": 25000,
+  "monsters": [
+   {
+    "name": "Cobra Assassin",
+    "gif": "/assets/monsters/cobra-assassin.gif"
+   },
+   {
+    "name": "Cobra Scout",
+    "gif": "/assets/monsters/cobra-scout.gif"
+   },
+   {
+    "name": "Cobra Vizier",
+    "gif": "/assets/monsters/cobra-vizier.gif"
+   }
+  ],
+  "reward": [
+   "40.000.000 EXP",
+   "1x Scarlett Chest",
+   "2x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "12.000.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 72,
+  "task": "Lost Soul",
+  "gif": "/assets/tasks/lost-soul.png",
+  "qty": 26000,
+  "monsters": [
+   {
+    "name": "Flimsy Lost Soul",
+    "gif": "/assets/monsters/flimsy-lost-soul.gif"
+   },
+   {
+    "name": "Mean Lost Soul",
+    "gif": "/assets/monsters/mean-lost-soul.gif"
+   },
+   {
+    "name": "Freakish Lost Soul",
+    "gif": "/assets/monsters/freakish-lost-soul.gif"
+   }
+  ],
+  "reward": [
+   "34.000.000 EXP",
+   "1x Boosted Exercise Present (32.400 Charges) (Soulbound)",
+   "2x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "10.200.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 73,
+  "task": "Bulltaur Lair",
+  "gif": "/assets/tasks/bulltaur-lair.png",
+  "qty": 26000,
+  "monsters": [
+   {
+    "name": "Bulltaur Alchemist",
+    "gif": "/assets/monsters/bulltaur-alchemist.gif"
+   },
+   {
+    "name": "Bulltaur Brute",
+    "gif": "/assets/monsters/bulltaur-brute.gif"
+   },
+   {
+    "name": "Bulltaur Forgepriest",
+    "gif": "/assets/monsters/bulltaur-forgepriest.gif"
+   }
+  ],
+  "reward": [
+   "30.000.000 EXP",
+   "8.000.000 Gold Coins",
+   "2x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "9.000.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 74,
+  "task": "Warzone 7",
+  "gif": "/assets/tasks/warzone-7.png",
+  "qty": 27000,
+  "monsters": [
+   {
+    "name": "Afflicted Strider",
+    "gif": "/assets/monsters/afflicted-strider.gif"
+   },
+   {
+    "name": "Blemished Spawn",
+    "gif": "/assets/monsters/blemished-spawn.gif"
+   },
+   {
+    "name": "Eyeless Devourer",
+    "gif": "/assets/monsters/eyeless-devourer.gif"
+   }
+  ],
+  "reward": [
+   "40.000.000 EXP",
+   "3x Soul Core Bag",
+   "2x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "12.000.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 75,
+  "task": "Azzilon Castle",
+  "gif": "/assets/tasks/azzilon-castle.png",
+  "qty": 30000,
+  "monsters": [
+   {
+    "name": "Broodrider Inferniarch",
+    "gif": "/assets/monsters/broodrider-inferniarch.webp"
+   },
+   {
+    "name": "Gorger Inferniarch",
+    "gif": "/assets/monsters/gorger-inferniarch.webp"
+   },
+   {
+    "name": "Sineater Inferniarch",
+    "gif": "/assets/monsters/sineater-inferniarch.webp"
+   }
+  ],
+  "reward": [
+   "50.000.000 EXP",
+   "2x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "15.000.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 76,
+  "task": "Norcferatu Fortress",
+  "gif": "/assets/tasks/norcferatu-fortress.png",
+  "qty": 30000,
+  "monsters": [
+   {
+    "name": "Dworc Shadowstalker",
+    "gif": "/assets/monsters/dworc-shadowstalker.webp"
+   },
+   {
+    "name": "Gloom Maw",
+    "gif": "/assets/monsters/gloom-maw.webp"
+   },
+   {
+    "name": "Norcferatu Heartless",
+    "gif": "/assets/monsters/norcferatu-heartless.webp"
+   },
+   {
+    "name": "Norcferatu Nightweaver",
+    "gif": "/assets/monsters/norcferatu-nightweaver.webp"
+   },
+   {
+    "name": "Orclops Bloodbreaker",
+    "gif": "/assets/monsters/orclops-bloodbreaker.webp"
+   },
+   {
+    "name": "Varg",
+    "gif": "/assets/monsters/varg.webp"
+   }
+  ],
+  "reward": [
+   "50.000.000 EXP",
+   "2x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "15.000.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 77,
+  "task": "Nimmersatt's",
+  "gif": "/assets/tasks/nimmersatt-s.png",
+  "qty": 30000,
+  "monsters": [
+   {
+    "name": "Dragolisk",
+    "gif": "/assets/monsters/dragolisk.gif"
+   },
+   {
+    "name": "Mega Dragon",
+    "gif": "/assets/monsters/mega-dragon.gif"
+   },
+   {
+    "name": "Wardragon",
+    "gif": "/assets/monsters/wardragon.gif"
+   }
+  ],
+  "reward": [
+   "40.000.000 EXP",
+   "9.000.000 Gold Coins",
+   "2x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "12.000.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 78,
+  "task": "Salt Cave",
+  "gif": "/assets/tasks/salt-cave.png",
+  "qty": 30000,
+  "monsters": [
+   {
+    "name": "Bashmu",
+    "gif": "/assets/monsters/bashmu.gif"
+   },
+   {
+    "name": "Juvenile Bashmu",
+    "gif": "/assets/monsters/juvenile-bashmu.gif"
+   }
+  ],
+  "reward": [
+   "30.000.000 EXP",
+   "2x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "9.000.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 79,
+  "task": "Warzone 8",
+  "gif": "/assets/tasks/warzone-8.png",
+  "qty": 30000,
+  "monsters": [
+   {
+    "name": "Lavafungus",
+    "gif": "/assets/monsters/lavafungus.gif"
+   },
+   {
+    "name": "Lavaworm",
+    "gif": "/assets/monsters/lavaworm.gif"
+   },
+   {
+    "name": "Streaked Devourer",
+    "gif": "/assets/monsters/streaked-devourer.gif"
+   }
+  ],
+  "reward": [
+   "45.000.000 EXP",
+   "100x Charm Points",
+   "2x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "13.500.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 80,
+  "task": "Castle Catacombs",
+  "gif": "/assets/tasks/castle-catacombs.png",
+  "qty": 30000,
+  "monsters": [
+   {
+    "name": "Hellhunter Inferniarch",
+    "gif": "/assets/monsters/hellhunter-inferniarch.webp"
+   },
+   {
+    "name": "Spellreaper Inferniarch",
+    "gif": "/assets/monsters/spellreaper-inferniarch.webp"
+   },
+   {
+    "name": "Brinebrute Inferniarch",
+    "gif": "/assets/monsters/brinebrute-inferniarch.webp"
+   }
+  ],
+  "reward": [
+   "55.000.000 EXP",
+   "2x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "16.500.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 81,
+  "task": "Ruins of Nuur",
+  "gif": "/assets/tasks/ruins-of-nuur.png",
+  "qty": 33000,
+  "monsters": [
+   {
+    "name": "Girtablilu Warrior",
+    "gif": "/assets/monsters/girtablilu-warrior.gif"
+   },
+   {
+    "name": "Venerable Girtablilu",
+    "gif": "/assets/monsters/venerable-girtablilu.gif"
+   }
+  ],
+  "reward": [
+   "40.000.000 EXP",
+   "3x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "12.000.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 82,
+  "task": "Ingol",
+  "gif": "/assets/tasks/ingol.png",
+  "qty": 35000,
+  "monsters": [
+   {
+    "name": "Boar Man",
+    "gif": "/assets/monsters/boar-man.gif"
+   },
+   {
+    "name": "Carnivostrich",
+    "gif": "/assets/monsters/carnivostrich.gif"
+   },
+   {
+    "name": "Crape Man",
+    "gif": "/assets/monsters/crape-man.gif"
+   },
+   {
+    "name": "Harpy",
+    "gif": "/assets/monsters/harpy.gif"
+   },
+   {
+    "name": "Liodile",
+    "gif": "/assets/monsters/liodile.gif"
+   },
+   {
+    "name": "Rhindeer",
+    "gif": "/assets/monsters/rhindeer.gif"
+   }
+  ],
+  "reward": [
+   "50.000.000 EXP",
+   "3x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "15.000.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 83,
+  "task": "Warzone 9",
+  "gif": "/assets/tasks/warzone-9.png",
+  "qty": 33000,
+  "monsters": [
+   {
+    "name": "Cave Chimera",
+    "gif": "/assets/monsters/cave-chimera.gif"
+   },
+   {
+    "name": "Tremendous Tyrant",
+    "gif": "/assets/monsters/tremendous-tyrant.gif"
+   },
+   {
+    "name": "Varnished Diremaw",
+    "gif": "/assets/monsters/varnished-diremaw.gif"
+   }
+  ],
+  "reward": [
+   "52.000.000 EXP",
+   "3x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "15.600.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 84,
+  "task": "Ferumbras Seal",
+  "gif": "/assets/tasks/ferumbras-seal.png",
+  "qty": 40000,
+  "monsters": [
+   {
+    "name": "Vexclaw",
+    "gif": "/assets/monsters/vexclaw.gif"
+   },
+   {
+    "name": "Grimeleech",
+    "gif": "/assets/monsters/grimeleech.gif"
+   },
+   {
+    "name": "Hellflayer",
+    "gif": "/assets/monsters/hellflayer.gif"
+   },
+   {
+    "name": "Juggernaut",
+    "gif": "/assets/monsters/juggernaut.gif"
+   },
+   {
+    "name": "Demon",
+    "gif": "/assets/monsters/demon.gif"
+   }
+  ],
+  "reward": [
+   "70.000.000 EXP",
+   "1x Boots of Homecoming",
+   "1x Mini Obelisk (Soulbound)",
+   "3x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "21.000.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 85,
+  "task": "Isle of Ada",
+  "gif": "/assets/tasks/isle-of-ada.png",
+  "qty": 35000,
+  "monsters": [
+   {
+    "name": "Raubritter Chastener",
+    "gif": "/assets/monsters/raubritter-chastener.webp"
+   },
+   {
+    "name": "Raubritter Marksman",
+    "gif": "/assets/monsters/raubritter-marksman.webp"
+   },
+   {
+    "name": "Raubritter Skirmisher",
+    "gif": "/assets/monsters/raubritter-skirmisher.webp"
+   },
+   {
+    "name": "Night Harpy",
+    "gif": "/assets/monsters/night-harpy.gif"
+   }
+  ],
+  "reward": [
+   "75.000.000 EXP",
+   "10 Days VIP",
+   "3x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "22.500.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 86,
+  "task": "Podzilla Stalk",
+  "gif": "/assets/tasks/podzilla-stalk.png",
+  "qty": 35000,
+  "monsters": [
+   {
+    "name": "Rootthing Amber Shaper",
+    "gif": "/assets/monsters/rootthing-amber-shaper.gif"
+   },
+   {
+    "name": "Rootthing Nutshell",
+    "gif": "/assets/monsters/rootthing-nutshell.gif"
+   },
+   {
+    "name": "Rootthing Bug Tracker",
+    "gif": "/assets/monsters/rootthing-bug-tracker.gif"
+   }
+  ],
+  "reward": [
+   "73.000.000 EXP",
+   "3x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "21.900.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 87,
+  "task": "True Asura",
+  "gif": "/assets/tasks/true-asura.png",
+  "qty": 37000,
+  "monsters": [
+   {
+    "name": "True Dawnfire Asura",
+    "gif": "/assets/monsters/true-dawnfire-asura.gif"
+   },
+   {
+    "name": "True Midnight Asura",
+    "gif": "/assets/monsters/true-midnight-asura.gif"
+   },
+   {
+    "name": "True Frost Flower Asura",
+    "gif": "/assets/monsters/true-frost-flower-asura.gif"
+   },
+   {
+    "name": "True Feverbloom Asura",
+    "gif": "/assets/monsters/true-feverbloom-asura.gif"
+   }
+  ],
+  "reward": [
+   "67.000.000 EXP",
+   "3x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "20.100.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 88,
+  "task": "Omega Surface",
+  "gif": "/assets/monsters/omega-battler.gif",
+  "qty": 37000,
+  "monsters": [
+   {
+    "name": "Omega Battler",
+    "gif": "/assets/monsters/omega-battler.gif"
+   },
+   {
+    "name": "Omega Bastion",
+    "gif": "/assets/monsters/omega-bastion.gif"
+   },
+   {
+    "name": "Omega Bulwark",
+    "gif": "/assets/monsters/omega-bulwark.gif"
+   }
+  ],
+  "reward": [
+   "60.000.000 EXP",
+   "3x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "18.000.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 89,
+  "task": "Podzilla Bottom",
+  "gif": "/assets/tasks/podzilla-bottom.png",
+  "qty": 37000,
+  "monsters": [
+   {
+    "name": "Quara Looter",
+    "gif": "/assets/monsters/quara-looter.gif"
+   },
+   {
+    "name": "Quara Plunderer",
+    "gif": "/assets/monsters/quara-plunderer.gif"
+   },
+   {
+    "name": "Quara Raider",
+    "gif": "/assets/monsters/quara-raider.gif"
+   }
+  ],
+  "reward": [
+   "63.000.000 EXP",
+   "3x Conqueror Task Coin"
+  ],
+  "repeatableReward": [
+   "18.900.000 EXP"
+  ],
+  "room": "Conqueror Room"
+ },
+ {
+  "id": 90,
+  "task": "Earth Library",
+  "gif": "/assets/tasks/earth-library.png",
+  "qty": 25000,
+  "monsters": [
+   {
+    "name": "Cursed Book",
+    "gif": "/assets/monsters/cursed-book.gif"
+   },
+   {
+    "name": "Ink Blob",
+    "gif": "/assets/monsters/ink-blob.gif"
+   },
+   {
+    "name": "Biting Book",
+    "gif": "/assets/monsters/biting-book.gif"
+   }
+  ],
+  "reward": [
+   "60.000.000 EXP",
+   "1x Paragon Task Coin"
+  ],
+  "repeatableReward": [
+   "18.000.000 EXP"
+  ],
+  "room": "Paragon Room"
+ },
+ {
+  "id": 91,
+  "task": "Ice Library",
+  "gif": "/assets/tasks/ice-library.png",
+  "qty": 30000,
+  "monsters": [
+   {
+    "name": "Icecold Book",
+    "gif": "/assets/monsters/icecold-book.gif"
+   },
+   {
+    "name": "Squid Warden",
+    "gif": "/assets/monsters/squid-warden.gif"
+   },
+   {
+    "name": "Animated Feather",
+    "gif": "/assets/monsters/animated-feather.gif"
+   }
+  ],
+  "reward": [
+   "70.000.000 EXP",
+   "1x Paragon Task Coin"
+  ],
+  "repeatableReward": [
+   "21.000.000 EXP"
+  ],
+  "room": "Paragon Room"
+ },
+ {
+  "id": 92,
+  "task": "Fire Library",
+  "gif": "/assets/tasks/fire-library.png",
+  "qty": 40000,
+  "monsters": [
+   {
+    "name": "Burning Book",
+    "gif": "/assets/monsters/burning-book.gif"
+   },
+   {
+    "name": "Rage Squid",
+    "gif": "/assets/monsters/rage-squid.gif"
+   },
+   {
+    "name": "Guardian of Tales",
+    "gif": "/assets/monsters/guardian-of-tales.gif"
+   }
+  ],
+  "reward": [
+   "90.000.000 EXP",
+   "1x Paragon Task Coin"
+  ],
+  "repeatableReward": [
+   "27.000.000 EXP"
+  ],
+  "room": "Paragon Room"
+ },
+ {
+  "id": 93,
+  "task": "Energy Library",
+  "gif": "/assets/tasks/energy-library.png",
+  "qty": 50000,
+  "monsters": [
+   {
+    "name": "Energetic Book",
+    "gif": "/assets/monsters/energetic-book.gif"
+   },
+   {
+    "name": "Brain Squid",
+    "gif": "/assets/monsters/brain-squid.gif"
+   },
+   {
+    "name": "Energuardian of Tales",
+    "gif": "/assets/monsters/energuardian-of-tales.gif"
+   }
+  ],
+  "reward": [
+   "100.000.000 EXP",
+   "1x Library Ticket",
+   "1x Paragon Task Coin"
+  ],
+  "repeatableReward": [
+   "30.000.000 EXP"
+  ],
+  "room": "Paragon Room"
+ },
+ {
+  "id": 94,
+  "task": "Outter Crypt",
+  "gif": "/assets/tasks/outter-crypt.png",
+  "qty": 50000,
+  "monsters": [
+   {
+    "name": "Walking Dread",
+    "gif": "/assets/monsters/walking-dread.webp"
+   },
+   {
+    "name": "Crypt Construct",
+    "gif": "/assets/monsters/crypt-construct.webp"
+   },
+   {
+    "name": "Haunted Hunter",
+    "gif": "/assets/monsters/haunted-hunter.webp"
+   }
+  ],
+  "reward": [
+   "130.000.000 EXP",
+   "200x Charm Points",
+   "1x Paragon Task Coin"
+  ],
+  "repeatableReward": [
+   "39.000.000 EXP"
+  ],
+  "room": "Paragon Room"
+ },
+ {
+  "id": 95,
+  "task": "Sparkling Pools",
+  "gif": "/assets/tasks/sparkling-pools.png",
+  "qty": 75000,
+  "monsters": [
+   {
+    "name": "Emerald Tortoise",
+    "gif": "/assets/monsters/emerald-tortoise.gif"
+   },
+   {
+    "name": "Gore Horn",
+    "gif": "/assets/monsters/gore-horn.gif"
+   },
+   {
+    "name": "Gorerilla",
+    "gif": "/assets/monsters/gorerilla.gif"
+   },
+   {
+    "name": "Hulking Prehemoth",
+    "gif": "/assets/monsters/hulking-prehemoth.gif"
+   },
+   {
+    "name": "Sabretooth",
+    "gif": "/assets/monsters/sabretooth.gif"
+   }
+  ],
+  "reward": [
+   "150.000.000 EXP",
+   "1x Primal Bag",
+   "5x Roulette Coin (Soulbound)",
+   "1x Paragon Task Coin"
+  ],
+  "repeatableReward": [
+   "45.000.000 EXP"
+  ],
+  "room": "Paragon Room"
+ },
+ {
+  "id": 96,
+  "task": "Crystal Enigma",
+  "gif": "/assets/tasks/crystal-enigma.png",
+  "qty": 75000,
+  "monsters": [
+   {
+    "name": "Headpecker",
+    "gif": "/assets/monsters/headpecker.gif"
+   },
+   {
+    "name": "Mantosaurus",
+    "gif": "/assets/monsters/mantosaurus.gif"
+   },
+   {
+    "name": "Mercurial Menace",
+    "gif": "/assets/monsters/mercurial-menace.gif"
+   },
+   {
+    "name": "Noxious Ripptor",
+    "gif": "/assets/monsters/noxious-ripptor.gif"
+   },
+   {
+    "name": "Shrieking Cry-stal",
+    "gif": "/assets/monsters/shrieking-cry-stal.gif"
+   }
+  ],
+  "reward": [
+   "150.000.000 EXP",
+   "1x Primal Bag",
+   "5x Roulette Coin (Soulbound)",
+   "1x Paragon Task Coin"
+  ],
+  "repeatableReward": [
+   "45.000.000 EXP"
+  ],
+  "room": "Paragon Room"
+ },
+ {
+  "id": 97,
+  "task": "Unhallowed Crypt",
+  "gif": "/assets/tasks/unhallowed-crypt.png",
+  "qty": 75000,
+  "monsters": [
+   {
+    "name": "Crypt Fiend",
+    "gif": "/assets/monsters/crypt-fiend.webp"
+   },
+   {
+    "name": "Crypt Construct",
+    "gif": "/assets/monsters/crypt-construct.webp"
+   }
+  ],
+  "reward": [
+   "170.000.000 EXP",
+   "30 Days VIP",
+   "2x Paragon Task Coin"
+  ],
+  "repeatableReward": [
+   "51.000.000 EXP"
+  ],
+  "room": "Paragon Room"
+ },
+ {
+  "id": 98,
+  "task": "Monster Graveyard",
+  "gif": "/assets/tasks/monster-graveyard.png",
+  "qty": 75000,
+  "monsters": [
+   {
+    "name": "Sulphider",
+    "gif": "/assets/monsters/sulphider.gif"
+   },
+   {
+    "name": "Sulphur Spouter",
+    "gif": "/assets/monsters/sulphur-spouter.gif"
+   },
+   {
+    "name": "Nighthunter",
+    "gif": "/assets/monsters/nighthunter.gif"
+   },
+   {
+    "name": "Stalking Stalk",
+    "gif": "/assets/monsters/stalking-stalk.gif"
+   },
+   {
+    "name": "Undertaker",
+    "gif": "/assets/monsters/undertaker.gif"
+   }
+  ],
+  "reward": [
+   "150.000.000 EXP",
+   "1x Primal Bag",
+   "5x Roulette Coin (Soulbound)",
+   "2x Paragon Task Coin"
+  ],
+  "repeatableReward": [
+   "45.000.000 EXP"
+  ],
+  "room": "Paragon Room"
+ },
+ {
+  "id": 99,
+  "task": "Rotten Wasteland",
+  "gif": "/assets/tasks/rotten-wasteland.png",
+  "qty": 80000,
+  "monsters": [
+   {
+    "name": "Branchy Crawler",
+    "gif": "/assets/monsters/branchy-crawler.gif"
+   },
+   {
+    "name": "Rotten Golem",
+    "gif": "/assets/monsters/rotten-golem.gif"
+   },
+   {
+    "name": "Mould Phantom",
+    "gif": "/assets/monsters/mould-phantom.gif"
+   }
+  ],
+  "reward": [
+   "170.000.000 EXP",
+   "1x Bag You Desire",
+   "1x Mini Obelisk (Soulbound)",
+   "2x Paragon Task Coin"
+  ],
+  "repeatableReward": [
+   "51.000.000 EXP"
+  ],
+  "room": "Paragon Room"
+ },
+ {
+  "id": 100,
+  "task": "Claustrophobic Inferno",
+  "gif": "/assets/tasks/claustrophobic-inferno.png",
+  "qty": 80000,
+  "monsters": [
+   {
+    "name": "Brachiodemon",
+    "gif": "/assets/monsters/brachiodemon.gif"
+   },
+   {
+    "name": "Infernal Demon",
+    "gif": "/assets/monsters/infernal-demon.gif"
+   },
+   {
+    "name": "Infernal Phantom",
+    "gif": "/assets/monsters/infernal-phantom.gif"
+   }
+  ],
+  "reward": [
+   "190.000.000 EXP",
+   "1x Bag You Desire",
+   "1x Mini Obelisk (Soulbound)",
+   "2x Paragon Task Coin"
+  ],
+  "repeatableReward": [
+   "57.000.000 EXP"
+  ],
+  "room": "Paragon Room"
+ },
+ {
+  "id": 101,
+  "task": "Furious Crater",
+  "gif": "/assets/tasks/furious-crater.png",
+  "qty": 80000,
+  "monsters": [
+   {
+    "name": "Vibrant Phantom",
+    "gif": "/assets/monsters/vibrant-phantom.gif"
+   },
+   {
+    "name": "Courage Leech",
+    "gif": "/assets/monsters/courage-leech.gif"
+   },
+   {
+    "name": "Cloak of Terror",
+    "gif": "/assets/monsters/cloak-of-terror.gif"
+   }
+  ],
+  "reward": [
+   "210.000.000 EXP",
+   "1x Bag You Desire",
+   "1x Mini Obelisk (Soulbound)",
+   "2x Paragon Task Coin"
+  ],
+  "repeatableReward": [
+   "63.000.000 EXP"
+  ],
+  "room": "Paragon Room"
+ },
+ {
+  "id": 102,
+  "task": "Mirrored Nightmare",
+  "gif": "/assets/tasks/mirrored-nightmare.png",
+  "qty": 80000,
+  "monsters": [
+   {
+    "name": "Many Faces",
+    "gif": "/assets/monsters/many-faces.gif"
+   },
+   {
+    "name": "Druid's Apparition",
+    "gif": "/assets/monsters/druid-s-apparition.gif"
+   },
+   {
+    "name": "Knight's Apparition",
+    "gif": "/assets/monsters/knight-s-apparition.gif"
+   },
+   {
+    "name": "Paladin's Apparition",
+    "gif": "/assets/monsters/paladin-s-apparition.gif"
+   },
+   {
+    "name": "Sorcerer's Apparition",
+    "gif": "/assets/monsters/sorcerer-s-apparition.gif"
+   },
+   {
+    "name": "Monk's Apparition",
+    "gif": "/assets/monsters/monk-s-apparition.gif"
+   },
+   {
+    "name": "Distorted Phantom",
+    "gif": "/assets/monsters/distorted-phantom.gif"
+   }
+  ],
+  "reward": [
+   "230.000.000 EXP",
+   "1x Bag You Desire",
+   "1x Mini Obelisk (Soulbound)",
+   "2x Paragon Task Coin"
+  ],
+  "repeatableReward": [
+   "69.000.000 EXP"
+  ],
+  "room": "Paragon Room"
+ },
+ {
+  "id": 103,
+  "task": "Ebb and Flow",
+  "gif": "/assets/tasks/ebb-and-flow.png",
+  "qty": 80000,
+  "monsters": [
+   {
+    "name": "Bony Sea Devil",
+    "gif": "/assets/monsters/bony-sea-devil.gif"
+   },
+   {
+    "name": "Turbulent Elemental",
+    "gif": "/assets/monsters/turbulent-elemental.gif"
+   },
+   {
+    "name": "Capricious Phantom",
+    "gif": "/assets/monsters/capricious-phantom.gif"
+   }
+  ],
+  "reward": [
+   "250.000.000 EXP",
+   "1x Bag You Desire",
+   "1x Mini Obelisk (Soulbound)",
+   "2x Paragon Task Coin"
+  ],
+  "repeatableReward": [
+   "75.000.000 EXP"
+  ],
+  "room": "Paragon Room"
+ },
+ {
+  "id": 104,
+  "task": "Putrefactory",
+  "gif": "/assets/tasks/putrefactory.png",
+  "qty": 90000,
+  "monsters": [
+   {
+    "name": "Meandering Mushroom",
+    "gif": "/assets/monsters/meandering-mushroom.gif"
+   },
+   {
+    "name": "Oozing Carcass",
+    "gif": "/assets/monsters/oozing-carcass.gif"
+   },
+   {
+    "name": "Rotten Man-maggot",
+    "gif": "/assets/monsters/rotten-man-maggot.gif"
+   },
+   {
+    "name": "Sopping Carcass",
+    "gif": "/assets/monsters/sopping-carcass.gif"
+   },
+   {
+    "name": "Bloodjaw",
+    "gif": "/assets/monsters/bloodjaw.gif"
+   }
+  ],
+  "reward": [
+   "300.000.000 EXP",
+   "5x Tainted Heart",
+   "3x Paragon Task Coin"
+  ],
+  "repeatableReward": [
+   "90.000.000 EXP"
+  ],
+  "room": "Paragon Room"
+ },
+ {
+  "id": 105,
+  "task": "Gloom Pillars",
+  "gif": "/assets/tasks/gloom-pillars.png",
+  "qty": 90000,
+  "monsters": [
+   {
+    "name": "Converter",
+    "gif": "/assets/monsters/converter.gif"
+   },
+   {
+    "name": "Darklight Construct",
+    "gif": "/assets/monsters/darklight-construct.gif"
+   },
+   {
+    "name": "Darklight Emitter",
+    "gif": "/assets/monsters/darklight-emitter.gif"
+   },
+   {
+    "name": "Wandering Pillar",
+    "gif": "/assets/monsters/wandering-pillar.gif"
+   },
+   {
+    "name": "Bloodjaw",
+    "gif": "/assets/monsters/bloodjaw.gif"
+   }
+  ],
+  "reward": [
+   "300.000.000 EXP",
+   "3x Paragon Task Coin"
+  ],
+  "repeatableReward": [
+   "90.000.000 EXP"
+  ],
+  "room": "Paragon Room"
+ },
+ {
+  "id": 106,
+  "task": "Jaded Roots",
+  "gif": "/assets/tasks/jaded-roots.png",
+  "qty": 100000,
+  "monsters": [
+   {
+    "name": "Bloated Man-maggot",
+    "gif": "/assets/monsters/bloated-man-maggot.gif"
+   },
+   {
+    "name": "Mycobiontic Beetle",
+    "gif": "/assets/monsters/mycobiontic-beetle.gif"
+   },
+   {
+    "name": "Oozing Corpus",
+    "gif": "/assets/monsters/oozing-corpus.gif"
+   },
+   {
+    "name": "Sopping Corpus",
+    "gif": "/assets/monsters/sopping-corpus.gif"
+   },
+   {
+    "name": "Bloodjaw",
+    "gif": "/assets/monsters/bloodjaw.gif"
+   }
+  ],
+  "reward": [
+   "300.000.000 EXP",
+   "3x Paragon Task Coin"
+  ],
+  "repeatableReward": [
+   "90.000.000 EXP"
+  ],
+  "room": "Paragon Room"
+ },
+ {
+  "id": 107,
+  "task": "Darklight Core",
+  "gif": "/assets/tasks/darklight-core.png",
+  "qty": 100000,
+  "monsters": [
+   {
+    "name": "Darklight Matter",
+    "gif": "/assets/monsters/darklight-matter.gif"
+   },
+   {
+    "name": "Darklight Source",
+    "gif": "/assets/monsters/darklight-source.gif"
+   },
+   {
+    "name": "Darklight Striker",
+    "gif": "/assets/monsters/darklight-striker.gif"
+   },
+   {
+    "name": "Walking Pillar",
+    "gif": "/assets/monsters/walking-pillar.gif"
+   },
+   {
+    "name": "Bloodjaw",
+    "gif": "/assets/monsters/bloodjaw.gif"
+   }
+  ],
+  "reward": [
+   "300.000.000 EXP",
+   "5x Darklight Heart",
+   "3x Paragon Task Coin"
+  ],
+  "repeatableReward": [
+   "90.000.000 EXP"
+  ],
+  "room": "Paragon Room"
+ },
+ {
+  "id": 108,
+  "task": "Omega Deeper",
+  "gif": "/assets/monsters/omega-rampart.gif",
+  "qty": 120000,
+  "monsters": [
+   {
+    "name": "Omega Rampart",
+    "gif": "/assets/monsters/omega-rampart.gif"
+   },
+   {
+    "name": "Omega Moonbreaker",
+    "gif": "/assets/monsters/omega-moonbreaker.gif"
+   },
+   {
+    "name": "Omega Cinderflayer",
+    "gif": "/assets/monsters/omega-cinderflayer.gif"
+   }
+  ],
+  "reward": [
+   "600.000.000 EXP",
+   "3x Grand Stone of Ascension (Soulbound)",
+   "3x Paragon Task Coin"
+  ],
+  "repeatableReward": [
+   "180.000.000 EXP"
+  ],
+  "room": "Paragon Room"
+ },
+ {
+  "id": 109,
+  "task": "Radiant Skyhold",
+  "gif": "/assets/tasks/radiant-skyhold.png",
+  "qty": 130000,
+  "monsters": [
+   {
+    "name": "Radiant Acolyte",
+    "gif": "/assets/monsters/radiant-acolyte.webp"
+   },
+   {
+    "name": "Radiant Paragon",
+    "gif": "/assets/monsters/radiant-paragon.webp"
+   },
+   {
+    "name": "Radiant Warden",
+    "gif": "/assets/monsters/radiant-warden.webp"
+   },
+   {
+    "name": "Devoted Radiant Acolyte",
+    "gif": "/assets/monsters/devoted-radiant-acolyte.gif"
+   },
+   {
+    "name": "Devoted Radiant Paragon",
+    "gif": "/assets/monsters/devoted-radiant-paragon.gif"
+   },
+   {
+    "name": "Devoted Radiant Warden",
+    "gif": "/assets/monsters/devoted-radiant-warden.gif"
+   }
+  ],
+  "reward": [
+   "600.000.000 EXP",
+   "1x Eternal Grand Stone of Ascension (Soulbound)",
+   "3x Paragon Task Coin"
+  ],
+  "repeatableReward": [
+   "180.000.000 EXP"
+  ],
+  "room": "Paragon Room"
+ },
+ {
+  "id": 110,
+  "task": "Radiant Ascendancy",
+  "gif": "/assets/tasks/radiant-ascendancy.png",
+  "qty": 150000,
+  "monsters": [
+   {
+    "name": "Radiant Inquisitor",
+    "gif": "/assets/monsters/radiant-inquisitor.webp"
+   },
+   {
+    "name": "Radiant Templar",
+    "gif": "/assets/monsters/radiant-templar.webp"
+   },
+   {
+    "name": "Radiant Zealot",
+    "gif": "/assets/monsters/radiant-zealot.webp"
+   },
+   {
+    "name": "Devoted Radiant Inquisitor",
+    "gif": "/assets/monsters/devoted-radiant-inquisitor.gif"
+   },
+   {
+    "name": "Devoted Radiant Templar",
+    "gif": "/assets/monsters/devoted-radiant-templar.gif"
+   },
+   {
+    "name": "Devoted Radiant Zealot",
+    "gif": "/assets/monsters/devoted-radiant-zealot.gif"
+   }
+  ],
+  "reward": [
+   "600.000.000 EXP",
+   "1x Paragon Outfit",
+   "1x Paragon Backpack",
+   "3x Paragon Task Coin"
+  ],
+  "repeatableReward": [
+   "180.000.000 EXP"
+  ],
+  "room": "Paragon Room"
+ }
+]
